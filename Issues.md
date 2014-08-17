@@ -3,6 +3,7 @@ From the menu bar, select _Issues > New Issue_ to open a new issue form on the l
 
 ### Creating a new Issue with an existing set of filter conditions
 ![](https://cloud.githubusercontent.com/assets/2408722/3945066/57cc9470-262a-11e4-9054-eaa453de680f.png)
+To create an issue with labels/milestone/assignee matching the filter conditions of a particular issue panel, click on the **+** button beside the filter box of the issue panel, as shown in the screenshot above.
 
 # Editing an Issue
 
