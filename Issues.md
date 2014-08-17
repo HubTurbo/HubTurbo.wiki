@@ -7,4 +7,4 @@ To create an issue with labels/milestone/assignee matching the filter conditions
 
 # Labels/Milestone/Assignee Quick Add
 ![](https://cloud.githubusercontent.com/assets/2408722/3945107/6ce45aac-262d-11e4-8f41-1ea4fee6754c.png)
-Drag and drop 
+Drag and drop the desired label/milestone/assignee from the left sidebar onto the issue card as shown in the screenshot above.
