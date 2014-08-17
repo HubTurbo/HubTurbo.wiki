@@ -1,7 +1,7 @@
 **To perform operations on project milestones, first select Milestones Tab on the Side Bar**
 ## Adding a Milestone
 1. Select New Milestone button
-2. Enter new milestone title and due-date(optional) in Add Milestone Dialog
+2. Enter new milestone title and set due-date(optional) in Add Milestone Dialog
 3. Select Done
 
 ## Editing a Milestone
