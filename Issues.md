@@ -6,5 +6,5 @@ From the menu bar, select _Issues > New Issue_ to open a new issue form on the l
 To create an issue with labels/milestone/assignee matching the filter conditions of a particular issue panel, click on the **+** button beside the filter box of the issue panel, as shown in the screenshot above.
 
 # Labels/Milestone/Assignee Quick Add
-https://cloud.githubusercontent.com/assets/2408722/3945107/6ce45aac-262d-11e4-8f41-1ea4fee6754c.png
+![](https://cloud.githubusercontent.com/assets/2408722/3945107/6ce45aac-262d-11e4-8f41-1ea4fee6754c.png)
 Drag and drop 
