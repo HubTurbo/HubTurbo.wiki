@@ -94,7 +94,7 @@ Matches all issues with the given label. A group name may be used to qualify the
 
 Matches all issues assigned to the given person, identified by the given alias, GitHub username, or real name, in that priority.
 
-## state/status
+## state/status <a name="abcd"></a>
 
 *Expects one of `open` or `closed`*
 
