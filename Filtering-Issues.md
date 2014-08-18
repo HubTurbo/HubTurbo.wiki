@@ -3,11 +3,12 @@
 An essential part of HubTurbo's panel-based workflow is being able to control exactly what is shown in each panel. This is achieved through a tiny DSL for expressing a filter precisely.
 
 ### Contents
-```
+
 - [Predicates](#predicates)
-- [Predicates](#predicates)
-- [Predicates](#predicates)
-```
+- [Operators](#operators)
+- [Application](#application)
+- [Predicate Listing](#predicate-listing)
+
 ### Predicates
 
 Filter expressions are written as a series of predicates in the form `name(content)`. Panels will display only issues which satisfy their filter expression.
@@ -38,7 +39,13 @@ Operators may be written in any of the following forms:
 
 As in C-like languages, NOT is a prefix operator, AND and OR are infix and left-associative, and precedence goes: NOT > AND > OR.
 
-### Valid Predicates
+### Application
+
+Predicates are useful for specifying the exact subset of labels to show in a panel. This admits a useful secondary function -- dragging an issue onto a panel will cause HubTurbo to automatically apply the attributes required to make it show up in that panel! In other words, the issue will be modified such that it will be matched by the filter expression of the target panel.
+
+This will not work for ambiguous expressions (containing OR or NOT operators) and expressions containing predicates for which this does not make sense (`title`, `id`, `has`).
+
+### Predicate Listing
 
 All of the following predicates may be freely used and combined.
 
@@ -99,6 +106,4 @@ Matches all issues of the given state.
 
 *Expects one of `label`, `milestone`, `assignee`, or `parent`*
 
-Matches all issues with the given property set.
-
-### Applying Filter Expressions
+Matches all issues possessing the given attribute.
