@@ -3,5 +3,8 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
 # Contents
 
 - [Getting Started](Getting-Started)
-
-https://github.com/HubTurbo/HubTurbo/wiki/Getting-Started
+- [Issues](Issues)
+- [Labels and Label Groups](Labels-and-Label-Groups)
+- [Milestones](Milestones)
+- [Working with Panels](Working-with-Panels)
+- [Filtering Issues](Filtering-Issues)
