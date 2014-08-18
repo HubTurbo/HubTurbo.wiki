@@ -18,20 +18,20 @@ On HubTurbo, it is possible to see from an issue card the group a label belongs 
 ### Editing a Label Group
 1. Right-click on a label group to bring up context menu.
 2. Select _Edit Group_ in context menu.
-3. Edit label group name in Edit Label Group Dialog.
+3. Edit label group name in the Edit Label Group Dialog.
 4. Select _Done_
 
 ## Labels
 ### Adding a Label
 1. Right-click on a label group to bring up context menu.
 2. Select _New Label_ in context menu.
-3. Enter new label name and set label color in Add Label Dialog.
+3. Enter new label name and set label color in the Add Label Dialog.
 4. Select _Done_.
 
 ### Editing a Label
 1. Right-click on a label to bring up context menu.
 2. Select _Edit Label_ in context menu.
-3. Edit label name and set label color in Edit Label Dialog.
+3. Edit label name and set label color in the Edit Label Dialog.
 4. Select _Done_.
 
 ### Deleting a Label
