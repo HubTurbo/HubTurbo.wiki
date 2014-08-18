@@ -1,8 +1,17 @@
 **To perform operations on Labels, first navigate to the _Labels_ Tab on the Side Bar**
 ## Label Groups
+There are two types of label groups in HubTurbo: **Exclusive** and **Non-exclusive**.
+
+Exclusive label groups provide you with the option to have ‘one at a time’ label sets. An issue may only hold one label from the label group if the label group is exclusive. A label called _high_ in the exclusive group _priority_ will have its full name displayed as _priority.high_ in Github's web interface.
+
+Non-exclusive label groups do not have this restriction, and it is possible to select multiple labels belonging to the same non-exclusive label group to apply to an issue. A label called _ui_ in the non-exclusive group _component_ will have its full name displayed as _component-ui_ in Github's web interface.
+
+On HubTurbo, it is possible to see from an Issue Card the group a label belongs to by rolling your cursor over the label.
+![](https://cloud.githubusercontent.com/assets/3119252/3947376/d8a791f2-268a-11e4-9ec0-3495e57bb3e6.png)
+
 ### Adding a Label Group
 1. Select _New Label Group_ button
-2. Enter new label group name and set label group exclusivity. An Issue may only hold one label from the label group if it is set to exclusive. _Label group exclusivity can only be set at creation._
+2. Enter new label group name and set label group exclusivity. _Label group exclusivity can only be set at creation._
 3. Select _Done_
 
 ### Editing a Label Group
