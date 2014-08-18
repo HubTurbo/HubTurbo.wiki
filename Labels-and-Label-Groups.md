@@ -1,4 +1,4 @@
-**To perform operations on Labels, first navigate to the _Labels_ Tab on the Side Bar**
+**To perform operations on Labels, first select the _Labels_ Tab on the left sidebar**
 ## Label Groups
 There are two types of label groups in HubTurbo: **Exclusive** and **Non-exclusive**.
 
