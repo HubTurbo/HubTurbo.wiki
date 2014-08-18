@@ -1,10 +1,12 @@
-## Filter Expressions
+## Filtering Issues
+
+An essential part of HubTurbo's panel-based workflow is being able to control exactly what is shown in each panel. This is achieved through a tiny DSL for expressing a filter precisely.
 
 ### Predicates
 
-Filters are written as a series of predicates, in the form `name(content)`. Issues for which the entire filter expression returns true will be displayed.
+Filter expressions are written as a series of predicates in the form `name(content)`. Panels will display only issues which satisfy their filter expression.
 
-The query "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" may be expressed as follows:
+The query "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" is expressed simply as:
 
 ```
 assignee(john) ~state(closed) (milestone(v0.1) or milestone(v0.2))
@@ -20,7 +22,7 @@ assignee:john -state:closed (milestone:v0.1 or milestone:v0.2)
 
 ### Operators
 
-Logical operators (AND, OR, NOT) may be applied to any filter expression. This can be used to compose complex queries. If an operator is left out, AND is implicit.
+Logical operators (AND, OR, NOT) may be used to combine filter expressions. This can be used to compose complex queries. If an operator is left out between two expressions, their conjunction is implicitly taken.
 
 Operators may be written in any of the following forms:
 
@@ -31,6 +33,8 @@ Operators may be written in any of the following forms:
 As in C-like languages, NOT is a prefix operator, AND and OR are infix and left-associative, and precedence goes: NOT > AND > OR.
 
 ### Valid Predicates
+
+All of the following predicates may be freely used and combined.
 
 - `id` (`number`)
 - `title`
