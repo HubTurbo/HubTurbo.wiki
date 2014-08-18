@@ -1,4 +1,4 @@
-An essential part of HubTurbo's panel-based workflow is being able to control exactly what is shown in each panel. This is achieved through a tiny DSL for expressing a filter precisely.
+An essential part of HubTurbo's panel-based workflow is being able to control exactly what is shown in each panel. This is achieved through a tiny [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) for expressing a filter precisely.
 
 # Contents
 
