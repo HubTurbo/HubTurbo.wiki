@@ -11,29 +11,31 @@ On HubTurbo, it is possible to see from an Issue Card the group a label belongs 
 ![](https://cloud.githubusercontent.com/assets/3119252/3947376/d8a791f2-268a-11e4-9ec0-3495e57bb3e6.png)
 
 ### Adding a Label Group
-1. Select _New Label Group_ button
+1. Select _New Label Group_ button.
 2. Enter new label group name and set label group exclusivity. _Label group exclusivity can only be set at creation._
-3. Select _Done_
+3. Select _Done_.
 
 ### Editing a Label Group
-1. Right-click on a label group to bring up context menu
-2. Select Edit Group in context menu
-3. Edit label group name in Edit Label Group Dialog
+1. Right-click on a label group to bring up context menu.
+2. Select _Edit Group_ in context menu.
+3. Edit label group name in Edit Label Group Dialog.
 4. Select _Done_
 
 ## Labels
 ### Adding a Label
-1. Right-click on a label group to bring up context menu
-2. Select _New Label_ in context menu
-3. Enter new label name and set label color in Add Label Dialog
-4. Select _Done_
+1. Right-click on a label group to bring up context menu.
+2. Select _New Label_ in context menu.
+3. Enter new label name and set label color in Add Label Dialog.
+4. Select _Done_.
 
 ### Editing a Label
-1. Right-click on a label to bring up context menu
-2. Select _Edit Label_ in context menu
-3. Edit label name and set label color in Edit Label Dialog
-4. Select _Done_
+1. Right-click on a label to bring up context menu.
+2. Select _Edit Label_ in context menu.
+3. Edit label name and set label color in Edit Label Dialog.
+4. Select _Done_.
 
 ### Deleting a Label
-1. Right-click on a label to bring up context menu
-2. Select _Delete Label_ in context menu
+1. Right-click on a label to bring up context menu.
+2. Select _Delete Label_ in context menu.
+
+Note that there will be **no confirmation**, and **the label will be deleted immediately once you select _Delete Label_.** Deleting a label that is currently assigned to issues will cause it to be removed from those issues.
