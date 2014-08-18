@@ -49,35 +49,49 @@ All of the following predicates may be freely used and combined.
 
 #### id
 
-*Takes a `number`.*
+*Expects a `number`.*
 
 Matches the issue with the given id number.
 
-#### `title`
+#### title
+
+*Expects a string.*
 
 Matches all issues with a title containing the given string.
 
-#### `milestone`
+#### milestone
 
-Matches all issues associated with the given milestone.
+*Expects a string.*
 
-#### `parent` (`number`)
+Matches all issues associated with any milestones whose names contain the given string.
 
-Matches all issues with the given parent issue, identified by id number.
+#### parent
 
-#### `label` (`name`, `group.name`, or `group.`)
+*Expects a `number`.*
+
+Matches all issues with the parent issue identified by the given id number.
+
+#### label
+
+*Expects a string in the form `name`, `group.name`, or `group.`.*
 
 Matches all issues with the given label. A group name may be used to qualify the label, in case labels of the same name appear in different groups. If only a group name is provided, matches issues containing any label in the given group.
 
-#### `assignee`
+#### assignee
 
-Matches all issues assigned to the given person, identified by GitHub username, alias, or real name, in that priority.
+*Expects a string.*
 
-#### `state/status` (`open`, `closed`)
+Matches all issues assigned to the given person, identified by the given alias, GitHub username, or real name, in that priority.
+
+#### state/status
+
+*Expects one of `open` or `closed`.*
 
 Matches all issues of the given state.
 
-#### `has` (`label`, `milestone`, `assignee`, `parent`)
+#### has
+
+*Expects one of `label`, `milestone`, `assignee`, `parent`.*
 
 Matches all issues with the given property set.
 
