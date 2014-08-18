@@ -2,6 +2,12 @@
 
 An essential part of HubTurbo's panel-based workflow is being able to control exactly what is shown in each panel. This is achieved through a tiny DSL for expressing a filter precisely.
 
+### Contents
+```
+- [Predicates](#predicates)
+- [Predicates](#predicates)
+- [Predicates](#predicates)
+```
 ### Predicates
 
 Filter expressions are written as a series of predicates in the form `name(content)`. Panels will display only issues which satisfy their filter expression.
@@ -49,49 +55,49 @@ All of the following predicates may be freely used and combined.
 
 #### id
 
-*Expects a `number`.*
+*Expects a `number`*
 
 Matches the issue with the given id number.
 
 #### title
 
-*Expects a string.*
+*Expects a string*
 
 Matches all issues with a title containing the given string.
 
 #### milestone
 
-*Expects a string.*
+*Expects a string*
 
 Matches all issues associated with any milestones whose names contain the given string.
 
 #### parent
 
-*Expects a `number`.*
+*Expects a `number`*
 
 Matches all issues with the parent issue identified by the given id number.
 
 #### label
 
-*Expects a string in the form `name`, `group.name`, or `group.`.*
+*Expects a string in the form `name`, `group.name`, or `group.`*
 
 Matches all issues with the given label. A group name may be used to qualify the label, in case labels of the same name appear in different groups. If only a group name is provided, matches issues containing any label in the given group.
 
 #### assignee
 
-*Expects a string.*
+*Expects a string*
 
 Matches all issues assigned to the given person, identified by the given alias, GitHub username, or real name, in that priority.
 
 #### state/status
 
-*Expects one of `open` or `closed`.*
+*Expects one of `open` or `closed`*
 
 Matches all issues of the given state.
 
 #### has
 
-*Expects one of `label`, `milestone`, `assignee`, `parent`.*
+*Expects one of `label`, `milestone`, `assignee`, or `parent`*
 
 Matches all issues with the given property set.
 
