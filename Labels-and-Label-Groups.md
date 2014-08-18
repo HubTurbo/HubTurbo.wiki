@@ -6,7 +6,7 @@ Exclusive label groups provide you with the option to have ‘one at a time’ l
 
 Non-exclusive label groups do not have this restriction, and it is possible to select multiple labels belonging to the same non-exclusive label group to apply to an issue. A label called _ui_ in the non-exclusive group _component_ will have its full name displayed as _component-ui_ in Github's web interface.
 
-On HubTurbo, it is possible to see from an Issue Card the group a label belongs to by rolling your cursor over the label.
+On HubTurbo, it is possible to see from an issue card the group a label belongs to by rolling your cursor over the label.
 
 ![](https://cloud.githubusercontent.com/assets/3119252/3947376/d8a791f2-268a-11e4-9ec0-3495e57bb3e6.png)
 
