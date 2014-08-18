@@ -36,13 +36,49 @@ As in C-like languages, NOT is a prefix operator, AND and OR are infix and left-
 
 All of the following predicates may be freely used and combined.
 
-- `id` (`number`)
-- `title`
-- `milestone`
-- `parent` (`number`)
-- `label` (`name`, `group.name`, or `group.`)
-- `assignee`
-- `state/status` (`open`, `closed`)
-- `has` (`label`, `milestone`, `assignee`, `parent`)
+- [`id`](#id) (`number`)
+- [`title`](#title)
+- [`milestone`](#milestone)
+- [`parent`](#parent) (`number`)
+- [`label`](#label) (`name`, `group.name`, or `group.`)
+- [`assignee`](#assignee)
+- [`state/status`](#state) (`open`, `closed`)
+- [`has`](#has) (`label`, `milestone`, `assignee`, `parent`)
 
 `number`s may be written with a leading `#`.
+
+#### id
+
+*Takes a `number`.*
+
+Matches the issue with the given id number.
+
+#### `title`
+
+Matches all issues with a title containing the given string.
+
+#### `milestone`
+
+Matches all issues associated with the given milestone.
+
+#### `parent` (`number`)
+
+Matches all issues with the given parent issue, identified by id number.
+
+#### `label` (`name`, `group.name`, or `group.`)
+
+Matches all issues with the given label. A group name may be used to qualify the label, in case labels of the same name appear in different groups. If only a group name is provided, matches issues containing any label in the given group.
+
+#### `assignee`
+
+Matches all issues assigned to the given person, identified by GitHub username, alias, or real name, in that priority.
+
+#### `state/status` (`open`, `closed`)
+
+Matches all issues of the given state.
+
+#### `has` (`label`, `milestone`, `assignee`, `parent`)
+
+Matches all issues with the given property set.
+
+### Applying Filter Expressions
