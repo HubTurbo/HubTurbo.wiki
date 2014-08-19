@@ -1,5 +1,42 @@
-**To perform operations on Labels, first select the _Labels_ tab on the left sidebar**
-## Label Groups
+Labels provide a means of classifying issues. Effective use of labels will allow classes of issues to be easily identified and operated on.
+
+Labels can themselves be grouped. This provides additional conveniences such as label exclusivity.
+
+# Contents
+
+- Applying Labels to Issues
+- Operations on Labels
+- Operations on Label Groups
+
+# Applying Labels to Issues
+
+drag and drop
+click, ctrl+L, select
+
+# Operations on Labels
+
+Labels are visible in the appropriate tab on the side bar.
+
+## Adding a Label
+1. Right-click on a label group to bring up context menu.
+2. Select _New Label_ in context menu.
+3. Enter new label name and set label color in the Add Label Dialog.
+4. Select _Done_.
+
+## Editing a Label
+1. Right-click on a label to bring up context menu.
+2. Select _Edit Label_ in context menu.
+3. Edit label name and set label color in the Edit Label Dialog.
+4. Select _Done_.
+
+## Deleting a Label
+1. Right-click on a label to bring up context menu.
+2. Select _Delete Label_ in context menu.
+
+Note that there will be **no confirmation**, and **the label will be deleted immediately once you select _Delete Label_.** Deleting a label that is currently assigned to issues will cause it to be removed from those issues.
+
+# Operations on Label Groups
+
 There are two types of label groups in HubTurbo: **Exclusive** and **Non-exclusive**.
 
 Exclusive label groups provide you with the option to have ‘one at a time’ label sets. An issue may only hold one label from the label group if the label group is exclusive. A label called _high_ in the exclusive group _priority_ will have its full name displayed as _priority.high_ in Github's web interface.
@@ -10,32 +47,13 @@ On HubTurbo, it is possible to see from an issue card the group a label belongs 
 
 ![](https://cloud.githubusercontent.com/assets/3119252/3947376/d8a791f2-268a-11e4-9ec0-3495e57bb3e6.png)
 
-### Adding a Label Group
+## Adding a Label Group
 1. Select _New Label Group_ button.
 2. Enter new label group name and set label group exclusivity. _Label group exclusivity can only be set at creation._
 3. Select _Done_.
 
-### Editing a Label Group
+## Editing a Label Group
 1. Right-click on a label group to bring up context menu.
 2. Select _Edit Group_ in context menu.
 3. Edit label group name in the Edit Label Group Dialog.
 4. Select _Done_
-
-## Labels
-### Adding a Label
-1. Right-click on a label group to bring up context menu.
-2. Select _New Label_ in context menu.
-3. Enter new label name and set label color in the Add Label Dialog.
-4. Select _Done_.
-
-### Editing a Label
-1. Right-click on a label to bring up context menu.
-2. Select _Edit Label_ in context menu.
-3. Edit label name and set label color in the Edit Label Dialog.
-4. Select _Done_.
-
-### Deleting a Label
-1. Right-click on a label to bring up context menu.
-2. Select _Delete Label_ in context menu.
-
-Note that there will be **no confirmation**, and **the label will be deleted immediately once you select _Delete Label_.** Deleting a label that is currently assigned to issues will cause it to be removed from those issues.
