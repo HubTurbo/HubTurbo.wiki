@@ -1,4 +1,6 @@
-To start using HubTurbo, grab the latest release from [Releases](https://github.com/HubTurbo/HubTurbo/releases). You'll need Java 8 to run the application.
+You'll need [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) to use HubTurbo.
+
+To begin, grab the downloader [here](https://github.com/HubTurbo/HubTurbo/releases/download/v0.7.0/HubTurbo.jar). It will automatically install HubTurbo and keep it up to date. You may need to run it a second time after it installs a new version.
 
 When you launch HubTurbo, you'll be presented with a login dialog.
 
