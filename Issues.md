@@ -27,4 +27,4 @@ It is possible to create an issue with labels, milestone and assignee matching t
 
 # Quickly Adding Labels, Milestone, and Assignee <a name="quickly"></a>
 ![](https://cloud.githubusercontent.com/assets/2408722/3945107/6ce45aac-262d-11e4-8f41-1ea4fee6754c.png)
-1. Drag and drop the desired label, milestone or assignee from the left sidebar onto the issue card.
+Simply drag and drop the desired label, milestone or assignee from the left sidebar onto the issue card.
