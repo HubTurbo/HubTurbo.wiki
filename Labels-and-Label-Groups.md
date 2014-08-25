@@ -4,16 +4,16 @@ Labels can themselves be grouped. This provides additional conveniences such as 
 
 # Contents
 
-- Applying Labels to Issues
-- Operations on Labels
-- Operations on Label Groups
+- [Applying Labels to Issues](#applying)
+- [Operations on Labels](#labels)
+- [Operations on Label Groups](#groups)
 
-# Applying Labels to Issues
+# Applying Labels to Issues <a name="applying"></a>
 
 drag and drop
 click, ctrl+L, select
 
-# Operations on Labels
+# Operations on Labels <a name="labels"></a>
 
 Labels are visible in the appropriate tab on the side bar.
 
@@ -35,7 +35,7 @@ Labels are visible in the appropriate tab on the side bar.
 
 Note that there will be **no confirmation**, and **the label will be deleted immediately once you select _Delete Label_.** Deleting a label that is currently assigned to issues will cause it to be removed from those issues.
 
-# Operations on Label Groups
+# Operations on Label Groups <a name="groups"></a>
 
 There are two types of label groups in HubTurbo: **Exclusive** and **Non-exclusive**.
 
