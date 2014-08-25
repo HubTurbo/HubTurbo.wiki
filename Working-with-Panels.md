@@ -1,13 +1,13 @@
 With HubTurbo, it is possible to have multiple panels at a glance, each with different [filter expressions](https://github.com/HubTurbo/HubTurbo/wiki/Filtering-Issues). Knowing all the ways in which panels can be manipulated is essential to customising your workflow.
 
+![panels in action](https://cloud.githubusercontent.com/assets/3119252/3947820/ae2679b0-2695-11e4-97ea-29135a89fdcf.png)
+
 # Contents
 
 - [Adding a New Panel](#add)
 - [Closing a Panel](#close)
 - [Reordering Panels](#reorder)
 - [Moving Issues Between Panels](#issues)
-
-![](https://cloud.githubusercontent.com/assets/3119252/3947820/ae2679b0-2695-11e4-97ea-29135a89fdcf.png)
 
 # Adding a New Panel <a name="add"></a>
 
