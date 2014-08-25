@@ -1,3 +1,11 @@
+Milestones are another way of classifying labels, with added conveniences for managing a due date and progress of completion. They are meant to reflect project milestones.
+
+# Contents
+
+- [Applying Labels to Issues](#applying)
+- [Operations on Labels](#labels)
+- [Operations on Label Groups](#groups)
+
 **To perform operations on project milestones, first select the _Milestones_ tab on the left sidebar**
 
 ### Adding a Milestone
