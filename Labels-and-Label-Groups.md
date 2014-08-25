@@ -10,8 +10,13 @@ Labels can themselves be grouped. This provides additional conveniences such as 
 
 # Applying Labels to Issues <a name="applying"></a>
 
-drag and drop
-click, ctrl+L, select
+There are a number of ways to associate labels with issues.
+
+The easiest way is through the sidebar on the left: simply drag the label you want to apply onto the appropriate issue.
+
+For a greater degree of control over which labels are applied (for example, if you want to apply a few at once), you could also click on the issue so it shows in the sidebar on the left. `Ctrl+L` or clicking on the Label field will bring up a dialog allowing you to select the right labels to apply.
+
+The last way is to drag an issue across panels, utilising [filter expressions](Filtering-Issues/#application).
 
 # Operations on Labels <a name="labels"></a>
 
