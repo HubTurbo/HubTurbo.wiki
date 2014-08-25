@@ -8,4 +8,4 @@ Simply point HubTurbo at the repository you want it to use and sign in with your
 
 Managing issues also involves [grouping them with labels](https://github.com/HubTurbo/HubTurbo/wiki/Labels-and-Label-Groups) and [putting them under milestones](https://github.com/HubTurbo/HubTurbo/wiki/Milestones). Head over to the relevant pages to learn more about these.
 
-Once you're familiar with the basic elements, you may want to try a more streamlined workflow using [panels](https://github.com/HubTurbo/HubTurbo/wiki/Working-with-Panels) and [filters](https://github.com/HubTurbo/HubTurbo/wiki/Filtering-Issues).
+Once you're familiar with the basic elements, you may want to try a more streamlined workflow using [panels](Working-with-Panels) and [filters](https://github.com/HubTurbo/HubTurbo/wiki/Filtering-Issues).
