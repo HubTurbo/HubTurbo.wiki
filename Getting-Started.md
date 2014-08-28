@@ -1,4 +1,4 @@
-You'll need [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) to use HubTurbo.
+You'll need [Java 8u20](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or later to use HubTurbo.
 
 To begin, grab the downloader [here](https://github.com/HubTurbo/HubTurbo/releases/download/v0.7.0/HubTurbo.jar). It will automatically install HubTurbo and keep it up to date. You may need to run it a second time after it installs a new version.
 
