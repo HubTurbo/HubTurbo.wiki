@@ -1,74 +1,114 @@
-An essential part of HubTurbo's panel-based workflow is being able to control exactly what is shown in each panel. This is achieved through a tiny [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) for expressing a filter precisely.
+An essential part of HubTurbo's panel-based workflow is being able to control precisely what is shown in each panel. This is achieved by writing a filter which expresses what exactly a column should contain.
 
 # Contents
 
-- [Predicates](#predicates)
+- [Basics](#basics)
+- [Key Differences](#key-differences)
 - [Operators](#operators)
+- [Examples](#examples)
 - [Application](#application)
 - [Predicate Listing](#predicate-listing)
+- [Incompatibilities](#incompatibilities)
 
-# Predicates
+# Basics
 
-Filter expressions are written as a series of predicates in the form `name(content)`. Panels will display only issues which satisfy their filter expression.
+Filters are compatible with a subset of GitHub's search syntax. Their documentation is a great reference for the details:
 
-The query "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" is expressed simply as:
+- [Searching Issues](https://help.github.com/articles/searching-issues/)
+- [Search Syntax](https://help.github.com/articles/search-syntax/)
 
-```
-assignee(john) ~state(closed) (milestone(v0.1) or milestone(v0.2))
-```
+To very quickly summarise the key points in our own words:
 
-As shown, parentheses are also used for grouping.
+- Filters contain **keywords**, **qualifiers**, and **meta-qualifiers**.
+    + A **keyword** is a search term which matches issue text. The filter `cats dogs` will pick issues containing both the words `cats` and `dogs`.
+    + A **qualifier** is a search term which matches metadata instead of text. `label:red` will match issues with the label `red`.
+    + A **meta-qualifier** changes the semantics of keywords or qualifiers. `in:title meow` will pick issues with the text `meow` in their titles only.
+- All of the above can be freely intermixed and combined with operators.
 
-Predicates may also be written in the form `name:content` if `content` contains no spaces. This allows a syntax resembling that of Google Code's filter language:
+# Key Differences
 
-```
-assignee:john -state:closed (milestone:v0.1 or milestone:v0.2)
-```
+HubTurbo extends GitHub's search syntax in a number of ways.
+
+- Boolean operators are supported for all qualifiers. `assignee:alice OR assignee:bob` will show issues which match either qualifier in a column.
+- Parentheses can be used for grouping.
+- Quotation marks can additionally be used to specify search keywords containing spaces. For example, `"test case"` will match issues containing the string `test case`, space included.
+- A number of qualifiers are not yet supported or [inapplicable](#incompatibilities).
 
 # Operators
 
-Logical operators (AND, OR, NOT) may be used to combine filter expressions. This can be used to compose complex queries. If an operator is left out between two expressions, their conjunction is implicitly taken.
+Logical operators (AND, OR, NOT) may be used to combine qualifiers. This can be used to compose complex filters. If an operator is left out between two expressions, their conjunction is implicitly taken.
 
 Operators may be written in any of the following forms:
 
-- AND: `and`, `&&`, `&`
-- OR: `or`, `||`, `|`
-- NOT: `~`, `!`, `-`
+- AND: `AND` `&&` `&`
+- OR: `OR` `||` `|`
+- NOT: `NOT` `~` `!` `-`
 
 As in C-like languages, NOT is a prefix operator, AND and OR are infix and left-associative, and precedence goes: NOT > AND > OR.
 
+# Examples
+
+The filter "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" may be expressed as:
+
+```
+assignee:john -state:closed (milestone:v0.1 OR milestone:v0.2)
+```
+
 # Application
 
-Predicates are useful for specifying the exact subset of labels to show in a panel. This admits a useful secondary function -- dragging an issue onto a panel will cause HubTurbo to automatically apply the attributes required to make it show up in that panel! In other words, the issue will be modified such that it will be matched by the filter expression of the target panel.
+Predicates are useful for specifying the exact subset of labels to show in a panel. This admits a useful secondary function -- dragging an issue onto a panel will cause HubTurbo to automatically apply the attributes required to make it show up in that panel! In other words, the issue will be modified such that it will be matched by the filter of the target panel.
 
-This will not work for ambiguous expressions (containing OR or NOT operators) and expressions containing predicates for which this does not make sense (`title`, `id`, `has`).
+This will not work for ambiguous expressions (containing OR or NOT operators) and expressions containing predicates for which this does not make sense (`title`, `id`, `in`, `has`, etc.).
 
 # Predicate Listing
 
-All of the following predicates may be freely used and combined.
-
-- [`id`](#id) (`number`)
+- [`id`](#id)
+- [`keyword`](#keyword)
 - [`title`](#title)
+- [`body`](#body)
 - [`milestone`](#milestone)
-- [`parent`](#parent) (`number`)
-- [`label`](#label) (`name`, `group.name`, or `group.`)
+- [`parent`](#parent)
+- [`label`](#label)
 - [`assignee`](#assignee)
-- [`state/status`](#state) (`open`, `closed`)
-- [`has`](#has) (`label`, `milestone`, `assignee`, `parent`)
+- [`author`](#author)
+- [`involves`](#involves)
+- [`state`](#state)
+- [`has`](#has)
+- [`no`](#no)
+- [`in`](#in)
+- [`type`](#type)
+- [`is`](#is)
+- [`created`](#created)
 
-`number`s may be written with a leading `#`.
+### Formats
+
+- Numbers may be written with a leading `#`.
+- Dates are written as `YYYY-MM-DD`.
+- Date ranges are written using a relational operator (e.g. `>=2014-1-1`) or as a range (e.g. `2014-1-1 .. 2014-2-1`).
 
 ## id
 
-*Expects a `number`*
+*Expects a number*
 
 Matches the issue with the given id number.
+
+## keyword
+
+*Expects a string*
+
+Matches all issues with text containing the given string. Same as not specifying a qualifier.
 
 ## title
 
 *Expects a string*
 
 Matches all issues with a title containing the given string.
+
+## body
+
+*Expects a string*
+
+Matches all issues with a body (or description) containing the given string.
 
 ## milestone
 
@@ -78,7 +118,7 @@ Matches all issues associated with any milestones whose names contain the given 
 
 ## parent
 
-*Expects a `number`*
+*Expects a number*
 
 Matches all issues with the parent issue identified by the given id number.
 
@@ -94,7 +134,19 @@ Matches all issues with the given label. A group name may be used to qualify the
 
 Matches all issues assigned to the given person, identified by the given alias, GitHub username, or real name, in that priority.
 
-## state/status <a name="state"></a>
+## author
+
+*Expects a string*
+
+Matches all issues created by the given person, identified by the given alias, GitHub username, or real name, in that priority.
+
+## involves
+
+*Expects a string*
+
+Matches all issues involving (assigned to or created by) the given person, identified by the given alias, GitHub username, or real name, in that priority.
+
+## state
 
 *Expects one of `open` or `closed`*
 
@@ -105,3 +157,49 @@ Matches all issues of the given state.
 *Expects one of `label`, `milestone`, `assignee`, or `parent`*
 
 Matches all issues possessing the given attribute.
+
+## no
+
+*Expects one of `label`, `milestone`, `assignee`, or `parent`*
+
+The negation of `has`. Matches all issues without the given attribute.
+
+## in
+
+*Expects one of `title` or `body`*
+
+Meta-qualifier. Changes the semantics of `keyword` so it only searches in either the title or body.
+
+## type
+
+*Expects one of `issue` or `pr`*
+
+Matches issues of a given issue type. Pull requests are loosely considered issues in that the same operations work on both; this predicate allows users to distinguish them.
+
+## is
+
+*Expects one of `open`, `closed`, `pr`, `issue`, `merged`, or `unmerged`*
+
+Matches issues which are either open or closed, a pull request or an issue, or depending on their merged status if they are pull requests. Is partially an alias for `state` and `type`.
+
+## created
+
+*Expects a date or date range*
+
+Matches issues which are created on a given date, or within a given date range.
+
+# Incompatibilities
+
+HubTurbo's filter system is in a number of ways incompatible with GitHub's.
+
+- GitHub's filter system is site-wide and so contains qualifiers for matching repositories, language, etc. HubTurbo's filters are strictly for use with issues, so such qualifiers are inapplicable:
+    + `language`
+    + `is:public|private` (repository)
+    + `team`
+    + `repo`
+- A number of qualifiers are not implemented because they would require as-yet unimplemented features in HubTurbo.
+    + `in:comment`
+    + `comments:[number range]`
+    + `closed:[date range]`
+    + `mentions:[string]`
+    + `commenter:[string]`
