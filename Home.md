@@ -2,7 +2,7 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
 
 # Contents
 
-- [Getting Started](Getting-Started)
+- [[Getting Started]]
 - [Issues](Issues)
 - [Labels and Label Groups](Labels-and-Label-Groups)
 - [Milestones](Milestones)
