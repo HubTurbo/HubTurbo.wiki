@@ -4,7 +4,5 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
 
 - [[Getting Started]]
 - [[Issues]]
-- [[Labels and Label Groups]]
-- [[Milestones]]
 - [[Working with Panels]]
 - [[Filtering Issues]]
