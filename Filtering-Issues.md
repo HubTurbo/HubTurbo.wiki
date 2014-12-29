@@ -16,6 +16,7 @@ Filters are compatible with a subset of GitHub's search syntax. Their documentat
 
 - [Searching Issues](https://help.github.com/articles/searching-issues/)
 - [Search Syntax](https://help.github.com/articles/search-syntax/)
+- [Examples](http://zachholman.com/posts/searching-github-issues/)
 
 To very quickly summarise the key points in our own words:
 
