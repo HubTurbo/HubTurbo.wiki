@@ -3,8 +3,8 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
 # Contents
 
 - [[Getting Started]]
-- [Issues](Issues)
-- [Labels and Label Groups](Labels-and-Label-Groups)
-- [Milestones](Milestones)
-- [Working with Panels](Working-with-Panels)
-- [Filtering Issues](Filtering-Issues)
+- [[Issues]]
+- [[Labels and Label Groups]]
+- [[Milestones]]
+- [[Working with Panels]]
+- [[Filtering Issues]]
