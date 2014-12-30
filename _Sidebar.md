@@ -5,3 +5,5 @@
 - [[Labels and Milestones]]
 - [[Working with Panels]]
 - [[Filtering Issues]]
+- [[Configuration]]
+- [[Contributing]]
