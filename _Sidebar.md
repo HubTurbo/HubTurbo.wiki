@@ -7,3 +7,4 @@
 - [[Filtering Issues]]
 - [[Configuration]]
 - [[Contributing]]
+- [[Changelog]]
