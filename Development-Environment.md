@@ -1,0 +1,3 @@
+- JDK 1.8u20 or later
+- Eclipse Kepler (with [Java 8 support package](http://eclipse.org/downloads/java8/)) or later
+- Google Chrome 39 or later
