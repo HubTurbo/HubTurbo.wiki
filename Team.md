@@ -1,9 +1,10 @@
 ## Current Team Members
 
-- [Damith C. Rajapakse](http://github.com/damithc)
 - [Tay Chun Mei](http://github.com/taychunmei)
 - [Darius Foo](http://github.com/dariusf)
 - [Tan Wei Lin](http://github.com/xeluna)
+
+Supervised by Prof. [Damith C. Rajapakse](http://github.com/damithc)
 
 ## Past Team Members
 
