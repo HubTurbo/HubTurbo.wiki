@@ -9,7 +9,7 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
     - [[Working with Panels]]
     - [[Filtering Issues]]
     - [[Configuration]]
-    - [[Changelog]]
 - Developer Guide
     - [[Development Environment]]
+- [[Changelog]]
 - [[Team]]
