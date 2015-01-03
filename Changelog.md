@@ -1,3 +1,7 @@
+# V0.8.0
+
+- Basic feed
+
 # V0.7.21
 
 - Bug fixes
