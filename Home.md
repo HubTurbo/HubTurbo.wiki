@@ -9,4 +9,5 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
 - [[Filtering Issues]]
 - [[Configuration]]
 - [[Contributing]]
+- [[Team]]
 - [[Changelog]]
