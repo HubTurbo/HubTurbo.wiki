@@ -7,7 +7,7 @@
     - [[Working with Panels]]
     - [[Filtering Issues]]
     - [[Configuration]]
-    - [[Changelog]]
 - Developer Guide
     - [[Development Environment]]
+- [[Changelog]]
 - [[Team]]
