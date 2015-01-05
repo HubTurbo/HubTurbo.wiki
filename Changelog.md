@@ -1,3 +1,9 @@
+# V0.8.1
+
+- Fixed bugs with selection being reset on refresh, jumping to the wrong items, and not being registered on click when window is not in focus
+- Made parser stricter when dealing with empty qualifiers
+- Improved appearance of login dialog
+
 # V0.8.0
 
 - Basic feed
