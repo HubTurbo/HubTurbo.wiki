@@ -1,3 +1,5 @@
+## Create and upload JAR
+
 - Change version number in `ui.UI`
 - Commit and tag, in the following format: `VMAJOR.MINOR.PATCH`
     - Replace `MAJOR`, `MINOR`, and `PATCH` with version numbers
@@ -9,7 +11,11 @@
 - Finish wizard
 - Upload JAR file to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
 
-To enable automatic updates:
+## Document changes
+
+- Update the [changelog](https://github.com/HubTurbo/HubTurbo/wiki/Changelog)
+
+## Enable automatic updates
 
 - Update [HubTurbo.xml](https://github.com/HubTurbo/AutoUpdater/blob/master/HubTurbo.xml) (both `serverURI` and `version`)
 - Commit (and optionally tag) in the same format as before
