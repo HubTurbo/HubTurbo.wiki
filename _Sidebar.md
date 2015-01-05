@@ -9,5 +9,6 @@
     - [[Configuration]]
 - Developer Guide
     - [[Development Environment]]
+    - [[Instructions for Release]]
 - [[Changelog]]
 - [[Team]]
