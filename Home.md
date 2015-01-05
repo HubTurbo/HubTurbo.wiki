@@ -11,5 +11,6 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information pertain
     - [[Configuration]]
 - Developer Guide
     - [[Development Environment]]
+    - [[Instructions for Release]]
 - [[Changelog]]
 - [[Team]]
