@@ -1,8 +1,8 @@
 # V0.8.1
 
-- Fixed bugs with selection being reset on refresh (#288), jumping to the wrong items (#290), and not being registered on click when window is not in focus (#291)
-- Made parser stricter when dealing with empty qualifiers (#300)
-- Improved appearance of login dialog (#283)
+- Fixed bugs with selection being reset on refresh, jumping to the wrong items, and not being registered on click when window is not in focus
+- Made parser stricter when dealing with empty qualifiers
+- Improved appearance of login dialog
 
 # V0.8.0
 
