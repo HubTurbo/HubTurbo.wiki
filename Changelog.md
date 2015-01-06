@@ -1,3 +1,9 @@
+# V1.0.0
+
+- Documentation page is now shown in the browser instead of a webview
+- Pull requests are differentiated from issues by an icon in the card
+- More logging
+
 # V0.9.0
 
 - Updater now integrates with HubTurbo and will show this changelog on startup if an update occurred
