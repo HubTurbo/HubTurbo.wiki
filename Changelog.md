@@ -1,3 +1,10 @@
+# V0.9.0
+
+- Updater now integrates with HubTurbo and will show this changelog on startup if an update occurred
+- Fixed bugs with issue status not updating, and with high memory usage
+- Fixed bugs with selection changing wrongly on refresh
+- Logs now contain more relevant information
+
 # V0.8.1
 
 - Fixed bugs with selection being reset on refresh, jumping to the wrong items, and not being registered on click when window is not in focus
