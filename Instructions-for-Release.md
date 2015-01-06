@@ -8,6 +8,7 @@
 - Push
 - In Eclipse, `File > Export > Runnable JAR file > ...`
 - `Extract required libraries into generated JAR` **(important!)**
+- Name the JAR file in the format: `resource-vMAJOR.MINOR.PATH.jar`
 - Finish wizard
 - Upload JAR file to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
 
