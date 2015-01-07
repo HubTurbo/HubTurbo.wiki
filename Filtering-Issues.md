@@ -88,6 +88,7 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - Numbers may be written with a leading `#`.
 - Dates are written as `YYYY-MM-DD`.
 - Date ranges are written using a relational operator (e.g. `>=2014-1-1`) or as a range (e.g. `2014-1-1 .. 2014-2-1`).
+- Number ranges are written using a relational operator (.e.g `>5`, `<=10`).
 
 ## id
 
