@@ -33,8 +33,9 @@ HubTurbo extends GitHub's search syntax in a number of ways.
 - Boolean operators are supported for all qualifiers. `assignee:alice OR assignee:bob` will show issues which match either qualifier in a column.
 - Parentheses can be used for grouping.
 - Quotation marks can additionally be used to specify search keywords containing spaces. For example, `"test case"` will match issues containing the string `test case`, space included.
+- Additional qualifiers are available, for example `has` and `updated`.
 
-However, a number of GitHub's qualifiers are not yet supported or [inapplicable](#incompatibilities).
+A number of GitHub's qualifiers are not yet supported or [inapplicable](#incompatibilities).
 
 # Operators
 
