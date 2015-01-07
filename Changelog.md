@@ -1,8 +1,14 @@
+# V1.1.0
+
+- `updated` filter qualifier
+- Force Refresh now shows a progress dialog
+- Fixed bug with issues being wrongly identified as pull requests
+- More logging
+
 # V1.0.0
 
 - Documentation page is now shown in the browser instead of a webview
 - Pull requests are differentiated from issues by an icon in the card
-- More logging
 
 # V0.9.0
 
