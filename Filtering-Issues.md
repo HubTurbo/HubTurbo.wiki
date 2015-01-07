@@ -7,7 +7,7 @@ An essential part of HubTurbo's panel-based workflow is being able to control pr
 - [Operators](#operators)
 - [Examples](#examples)
 - [Application](#application)
-- [Predicate Listing](#predicate-listing)
+- [Qualifiers](#qualifiers)
 - [Incompatibilities](#incompatibilities)
 
 # Basics
@@ -62,7 +62,7 @@ Predicates are useful for specifying the exact subset of labels to show in a pan
 
 This will not work for ambiguous expressions (containing OR or NOT operators) and expressions containing predicates for which this does not make sense (`title`, `id`, `in`, `has`, etc.).
 
-# Predicate Listing
+# Qualifiers
 
 - [`id`](#id)
 - [`keyword`](#keyword)
