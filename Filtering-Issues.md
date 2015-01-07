@@ -81,6 +81,7 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - [`type`](#type)
 - [`is`](#is)
 - [`created`](#created)
+- [`updated`](#updated)
 
 ### Formats
 
@@ -188,7 +189,13 @@ Matches issues which are either open or closed, a pull request or an issue, or d
 
 *Expects a date or date range*
 
-Matches issues which are created on a given date, or within a given date range.
+Matches issues which were created on a given date, or within a given date range.
+
+## updated
+
+*Expects a number range*
+
+Matches issues which were updated in the given number of hours. For example, `updated:<24` would match issues updated in the last day.
 
 # Incompatibilities
 
