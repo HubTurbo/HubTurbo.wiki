@@ -195,9 +195,9 @@ Matches issues which were created on a given date, or within a given date range.
 
 ## updated
 
-*Expects a number range*
+*Expects a number or  number range*
 
-Matches issues which were updated in the given number of hours. For example, `updated:<24` would match issues updated in the last day.
+Matches issues which were updated in the given number of hours. For example, `updated:<24` would match issues updated in the last day. If a number `n` is given, it is implicitly translated to `<n`.
 
 # Incompatibilities
 
