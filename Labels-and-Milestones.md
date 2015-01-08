@@ -1,17 +1,12 @@
 Labels and milestones are the main metadata items that may be associated with [issues](Issues).
 
-# Contents
-
-- [Creating Labels](#labels)
-- [Creating Milestones](#milestones)
-
-# Creating Labels <a name="labels"></a>
+## Creating Labels <a name="labels"></a>
 
 Labels are created through GitHub's UI.
 
 - Select `New > Label` (`Ctrl` + `L`) from the menu.
 
-# Creating Milestones <a name="milestones"></a>
+## Creating Milestones <a name="milestones"></a>
 
 Milestones are also created through GitHub's UI.
 
