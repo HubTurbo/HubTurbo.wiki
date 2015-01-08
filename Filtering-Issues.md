@@ -31,7 +31,7 @@ To very quickly summarise the key points in our own words:
 HubTurbo extends GitHub's search syntax in a number of ways.
 
 - Boolean operators are supported for all qualifiers. `assignee:alice OR assignee:bob` will show issues which match either qualifier in a column.
-- Parentheses can be used for grouping.
+- Parentheses can be used for grouping. `(assignee:alice OR assignee:bob) AND state:open` will show open issues assigned to either Alice or Bob.
 - Quotation marks can additionally be used to specify search keywords containing spaces. For example, `"test case"` will match issues containing the string `test case`, space included.
 - Additional qualifiers are available, for example `has` and `updated`.
 
@@ -55,6 +55,12 @@ The filter "all issues assigned to John that aren't closed and are due in milest
 
 ```
 assignee:john -state:closed (milestone:v0.1 OR milestone:v0.2)
+```
+
+"open issues updated in the last day" may be expressed as:
+
+```
+is:open updated:<24
 ```
 
 # Application
