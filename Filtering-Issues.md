@@ -1,6 +1,6 @@
 An essential part of HubTurbo's panel-based workflow is being able to control precisely what is shown in each panel. This is achieved by writing a filter which expresses what exactly a column should contain.
 
-# Contents
+## Contents
 
 - [Basics](#basics)
 - [Key Differences](#key-differences)
@@ -10,7 +10,7 @@ An essential part of HubTurbo's panel-based workflow is being able to control pr
 - [Qualifiers](#qualifiers)
 - [Incompatibilities](#incompatibilities)
 
-# Basics
+## Basics
 
 Filters are compatible with a subset of GitHub's search syntax. Their documentation is a great reference for the details:
 
@@ -26,7 +26,7 @@ To very quickly summarise the key points in our own words:
     + A **meta-qualifier** changes the semantics of keywords or qualifiers. `in:title meow` will pick issues with the text `meow` in their titles only.
 - All of the above can be freely intermixed and combined with operators.
 
-# Key Differences
+## Key Differences
 
 HubTurbo extends GitHub's search syntax in a number of ways.
 
@@ -37,7 +37,7 @@ HubTurbo extends GitHub's search syntax in a number of ways.
 
 A number of GitHub's qualifiers are not yet supported or [inapplicable](#incompatibilities).
 
-# Operators
+## Operators
 
 Logical operators (AND, OR, NOT) may be used to combine qualifiers. This can be used to compose complex filters. If an operator is left out between two expressions, their conjunction is implicitly taken.
 
@@ -49,7 +49,7 @@ Operators may be written in any of the following forms:
 
 As in C-like languages, NOT is a prefix operator, AND and OR are infix and left-associative, and precedence goes: NOT > AND > OR.
 
-# Examples
+## Examples
 
 The filter "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" may be expressed as:
 
@@ -63,13 +63,13 @@ assignee:john -state:closed (milestone:v0.1 OR milestone:v0.2)
 is:open updated:<24
 ```
 
-# Application
+## Application
 
 Predicates are useful for specifying the exact subset of labels to show in a panel. This admits a useful secondary function -- dragging an issue onto a panel will cause HubTurbo to automatically apply the attributes required to make it show up in that panel! In other words, the issue will be modified such that it will be matched by the filter of the target panel.
 
 This will not work for ambiguous expressions (containing OR or NOT operators) and expressions containing predicates for which this does not make sense (`title`, `id`, `in`, `has`, etc.).
 
-# Qualifiers
+## Qualifiers
 
 - [`id`](#id)
 - [`keyword`](#keyword)
@@ -90,122 +90,122 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - [`created`](#created)
 - [`updated`](#updated)
 
-### Formats
+#### Formats
 
 - Numbers are assumed to be integers.
 - Dates are written as `YYYY-MM-DD`.
 - Date ranges are written using a relational operator (e.g. `>=2014-1-1`) or as a range (e.g. `2014-1-1 .. 2014-2-1`).
 - Number ranges are written using a relational operator (.e.g `>5`, `<=10`).
 
-## id
+### id
 
 *Expects a number*
 
 Matches the issue with the given id number.
 
-## keyword
+### keyword
 
 *Expects a string*
 
 Matches all issues with text containing the given string. Same as not specifying a qualifier.
 
-## title
+### title
 
 *Expects a string*
 
 Matches all issues with a title containing the given string.
 
-## body
+### body
 
 *Expects a string*
 
 Matches all issues with a body (or description) containing the given string.
 
-## milestone
+### milestone
 
 *Expects a string*
 
 Matches all issues associated with any milestones whose names contain the given string.
 
-## parent
+### parent
 
 *Expects a number*
 
 Matches all issues with the parent issue identified by the given id number.
 
-## label
+### label
 
 *Expects a string in the form `name`, `group.name`, or `group.`*
 
 Matches all issues with the given label. A group name may be used to qualify the label, in case labels of the same name appear in different groups. If only a group name is provided, matches issues containing any label in the given group.
 
-## assignee
+### assignee
 
 *Expects a string*
 
 Matches all issues assigned to the given person, identified by the given alias, GitHub username, or real name, in that priority.
 
-## author
+### author
 
 *Expects a string*
 
 Matches all issues created by the given person, identified by the given alias, GitHub username, or real name, in that priority.
 
-## involves
+### involves
 
 *Expects a string*
 
 Matches all issues involving (assigned to or created by) the given person, identified by the given alias, GitHub username, or real name, in that priority.
 
-## state
+### state
 
 *Expects one of `open` or `closed`*
 
 Matches all issues of the given state.
 
-## has
+### has
 
 *Expects one of `label`, `milestone`, `assignee`, or `parent`*
 
 Matches all issues possessing the given attribute.
 
-## no
+### no
 
 *Expects one of `label`, `milestone`, `assignee`, or `parent`*
 
 The negation of `has`. Matches all issues without the given attribute.
 
-## in
+### in
 
 *Expects one of `title` or `body`*
 
 Meta-qualifier. Changes the semantics of `keyword` so it only searches in either the title or body.
 
-## type
+### type
 
 *Expects one of `issue` or `pr`*
 
 Matches issues of a given issue type. Pull requests are loosely considered issues in that the same operations work on both; this predicate allows users to distinguish them.
 
-## is
+### is
 
 *Expects one of `open`, `closed`, `pr`, `issue`, `merged`, or `unmerged`*
 
 Matches issues which are either open or closed, a pull request or an issue, or depending on their merged status if they are pull requests. Is partially an alias for `state` and `type`.
 
-## created
+### created
 
 *Expects a date or date range*
 
 Matches issues which were created on a given date, or within a given date range.
 
-## updated
+### updated
 
 *Expects a number or  number range*
 
 Matches issues which were updated in the given number of hours. For example, `updated:<24` would match issues updated in the last day. If a number `n` is given, it is implicitly translated to `<n`.
 
-# Incompatibilities
+## Incompatibilities
 
 HubTurbo's filter system is in a number of ways incompatible with GitHub's.
 
