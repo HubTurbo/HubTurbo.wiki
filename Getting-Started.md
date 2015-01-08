@@ -8,7 +8,7 @@ Once you've downloaded the dependencies, grab the downloader [here](https://gith
 
 When you launch HubTurbo, you'll be presented with a login dialog.
 
-First, point HubTurbo at the repository you want it to use by providing the repository owner and name. Following that you may sign in with your GitHub details. That's it -- you're now ready to start [creating issues](Issues)! HubTurbo will automatically synchronise changes you make with the repository's issue tracker. You can also manage [labels and milestones](Labels-and-Milestones).
+Point HubTurbo at the repository you want it to use by providing the repository owner and name, then sign in with your GitHub details. That's it -- you're now ready to start [creating issues](Issues)! HubTurbo will automatically synchronise changes you make with the repository's issue tracker. You can also manage [labels and milestones](Labels-and-Milestones).
 
 ![interface](https://cloud.githubusercontent.com/assets/4328341/5657733/7d486d4e-972e-11e4-8e7a-a836a6387aa7.png)
 
