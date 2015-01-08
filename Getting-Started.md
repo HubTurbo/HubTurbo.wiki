@@ -12,4 +12,4 @@ First, point HubTurbo at the repository you want it to use by providing the repo
 
 ![interface](https://cloud.githubusercontent.com/assets/4328341/5657733/7d486d4e-972e-11e4-8e7a-a836a6387aa7.png)
 
-Once you're familiar with the basics, you may want to streamline your workflow with [panels](Working-with-Panels) and [filters](Filtering-Issues).
+Once you're familiar with the [basics of the user interface](UI-Basics), you may want to streamline your workflow with [panels](Working-with-Panels) and [filters](Filtering-Issues).
