@@ -4,7 +4,7 @@ Let's start with the basics. To use HubTurbo, you'll need:
 - [Java 8u20](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or later
 - [Google Chrome](http://www.google.com/chrome/)
 
-Once you've downloaded the dependencies, grab the downloader [here](https://github.com/HubTurbo/AutoUpdater/releases/download/V0.9.0/HubTurbo.jar). It will automatically install HubTurbo and keep it up to date. You may need to run it a second time after it installs a new version.
+Once you've downloaded the dependencies, grab the installer [here](https://github.com/HubTurbo/AutoUpdater/releases/download/V0.9.0/HubTurbo.jar). It will automatically install HubTurbo and keep it up to date. You may need to run it a second time after it installs a new version.
 
 When you launch HubTurbo, you'll be presented with a login dialog.
 
