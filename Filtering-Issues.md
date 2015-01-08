@@ -92,9 +92,9 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 
 #### Formats
 
-- Numbers are assumed to be integers.
 - Dates are written as `YYYY-MM-DD`.
 - Date ranges are written using a relational operator (e.g. `>=2014-1-1`) or as a range (e.g. `2014-1-1 .. 2014-2-1`).
+- Numbers are assumed to be integers.
 - Number ranges are written using a relational operator (.e.g `>5`, `<=10`).
 
 ### id
