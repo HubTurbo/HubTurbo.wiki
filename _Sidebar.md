@@ -2,6 +2,7 @@
 
 - User Guide
     - [[Getting Started]]
+    - [[UI Basics]]
     - [[Issues]]
     - [[Labels and Milestones]]
     - [[Working with Panels]]
