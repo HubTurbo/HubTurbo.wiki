@@ -10,6 +10,6 @@ When you launch HubTurbo, you'll be presented with a login dialog.
 
 First, point HubTurbo at the repository you want it to use by providing the repository owner and name. Following that you may sign in with your GitHub details. That's it -- you're now ready to start [creating issues](Issues)! HubTurbo will automatically synchronise changes you make with the repository's issue tracker. You can also manage [labels and milestones](Labels-and-Milestones).
 
-![interface](https://cloud.githubusercontent.com/assets/4328341/5657529/590c91b0-972b-11e4-8f9b-af3e6e8b453e.png)
+![interface](https://cloud.githubusercontent.com/assets/4328341/5657733/7d486d4e-972e-11e4-8e7a-a836a6387aa7.png)
 
 Once you're familiar with the basics, you may want to streamline your workflow with [panels](Working-with-Panels) and [filters](Filtering-Issues).
