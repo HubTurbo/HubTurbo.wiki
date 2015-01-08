@@ -1,3 +1,8 @@
+# V1.2.0
+
+- Side panel is hidden
+- `updated` can now take a number and will default to `<` in that case
+
 # V1.1.0
 
 - `updated` filter qualifier
