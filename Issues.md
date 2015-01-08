@@ -1,17 +1,12 @@
 Issues are the main entities that HubTurbo manages.
 
-# Contents
-
-- [Creating Issues](#creating)
-- [Viewing Issues](#viewing)
-
-# Creating Issues <a name="creating"></a>
+## Creating Issues <a name="creating"></a>
 
 Issues are created through GitHub's UI, shown in the browser window.
 
 - Select `New > Issue` (`Ctrl` + `I`) from the menu.
 
-# Viewing Issues <a name="viewing"></a>
+## Viewing Issues <a name="viewing"></a>
 
 When viewed, issues are displayed in the browser window. They can be edited using GitHub's UI.
 
