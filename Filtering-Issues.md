@@ -1,4 +1,6 @@
-An essential part of HubTurbo's panel-based workflow is being able to control precisely what is shown in each panel. This is achieved by writing a filter which expresses what exactly a column should contain.
+An essential part of navigating GitHub with HubTurbo is having multiple panels, all filled with exactly the issues you're interested in. Controlling what shows up in panels is done by writing a filter which precisely expresses what it should contain.
+
+Don't worry, there isn't much syntax to learn!
 
 ## Contents
 
@@ -30,7 +32,7 @@ To very quickly summarise the key points in our own words:
 
 HubTurbo extends GitHub's search syntax in a number of ways.
 
-- Boolean operators are supported for all qualifiers. `assignee:alice OR assignee:bob` will show issues which match either qualifier in a column.
+- Boolean operators are supported for all qualifiers. `assignee:alice OR assignee:bob` will show issues which match either qualifier in a panel.
 - Parentheses can be used for grouping. `(assignee:alice OR assignee:bob) AND state:open` will show open issues assigned to either Alice or Bob.
 - Quotation marks can additionally be used to specify search keywords containing spaces. For example, `"test case"` will match issues containing the string `test case`, space included.
 - Additional qualifiers are available, for example `has` and `updated`.
