@@ -17,7 +17,3 @@ Panels can be added easily, from the menu or via hotkeys. Hotkeys are available 
 Panels can be reordered simply by dragging them into the desired position.
 
 Click on the space next to the `x` button and move the panel to the left or right.
-
-## Moving Issues Between Panels <a name="issues"></a>
-
-Issues can be easily moved between panels via drag and drop. How they are changed depends on the filter  of the destination panel; see [the relevant section](https://github.com/HubTurbo/HubTurbo/wiki/Filtering-Issues#application) in the article on filtering issues for more details.
