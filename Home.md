@@ -5,8 +5,6 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information about i
 - User Guide
     - [[Getting Started]]
     - [[UI Basics]]
-    - [[Issues]]
-    - [[Labels and Milestones]]
     - [[Working with Panels]]
     - [[Filtering Issues]]
 - Developer Guide
