@@ -6,14 +6,16 @@ Panels can be added easily, from the menu or via hotkeys. Hotkeys are available 
 
 - `View > Panel > Create Panel` to add a panel on the right.
     - `Ctrl + N` will do the same.
+
 - `View > Panel > Create Panel (Left)` to add a panel on the left.
     - `Ctrl + Shift + N` will do the same.
 
 ## Closing a Panel <a name="close"></a>
 
 - Click on the `x` button at the top of the panel.
+
 - `View > Panel > Close Panel`
-    - `Ctrl + W`
+    - `Ctrl + W` will do the same.
 
 ## Reordering Panels <a name="reorder"></a>
 
