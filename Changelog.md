@@ -1,3 +1,13 @@
+# V1.3.0
+
+- `updated` qualifier shows issue changes in issue panel
+- Improved appearance of login dialog
+- Login dialog now remembers basic details
+- Autocompletion includes collaborator names
+- Fixes for high memory usage over time due to concurrency issues
+- Columns are now known as panels
+- `Ctrl+W` now deletes the right panels
+
 # V1.2.0
 
 - Side panel is hidden
