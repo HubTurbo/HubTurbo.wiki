@@ -1,6 +1,6 @@
 ## Current Team Members
 
-- [Damith C. Rajapakse](http://github.com/damithc) (project mentor)
+- [Damith C. Rajapakse](http://damith.info) (project mentor)
 - [Darius Foo](http://github.com/dariusf) (project lead)
 - [Tay Chun Mei](http://github.com/taychunmei)
 - [Tan Wei Lin](http://github.com/xeluna)
