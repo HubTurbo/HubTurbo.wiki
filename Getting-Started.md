@@ -1,3 +1,5 @@
+Setting up
+---
 To use HubTurbo, you'll need:
 
 - A [GitHub account](https://github.com/login)
@@ -10,6 +12,7 @@ When it starts, you'll be presented with a login dialog. Point HubTurbo at the r
 
 That's it -- you're now all set to start using HubTurbo!
 
+Using HubTurbo
 ---
 [Let's start with the basics of navigating GitHub using HubTurbo](UI-Basics), then move on to HubTurbo's more advanced features!
 
