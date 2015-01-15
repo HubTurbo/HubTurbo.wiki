@@ -1,3 +1,11 @@
+# V1.4.0
+
+- Refactoring
+- Labels are no longer created automatically
+- Project configuration has been removed
+- Fixed bug where application wouldn't close when login button was clicked
+- Periodic updates now start from when previous ones end rather than occur at a fixed rate
+
 # V1.3.0
 
 - `updated` qualifier shows issue changes in issue panel
