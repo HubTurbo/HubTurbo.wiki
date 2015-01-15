@@ -1,3 +1,8 @@
+## Wrap up the milestone
+
+- Close completed issues
+- Issues which weren't finished should be moved to the next milestone
+
 ## Create and upload JAR
 
 - Change version number in `ui.UI`
