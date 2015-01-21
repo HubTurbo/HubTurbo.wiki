@@ -1,3 +1,10 @@
+# V1.5.0
+
+- Sets of panels can now be saved
+- Issue cards now show comment count
+- Issue status changes are now shown in feed
+- Fixed bug where `Ctrl+W` wouldn't close newly-created columns
+
 # V1.4.0
 
 - Refactoring
