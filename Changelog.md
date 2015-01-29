@@ -1,3 +1,10 @@
+# V1.6.0
+
+- Fixed bug where chromedriver wasn't extracted on startup
+- Fixed bugs with modifier keys in the filter box on OS X
+- Browser view now only initialises after login and no longer resizes sometimes afterwards
+- Added unit tests for login process
+
 # V1.5.0
 
 - Sets of panels can now be saved
