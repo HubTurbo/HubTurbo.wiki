@@ -1,3 +1,7 @@
+# V1.6.1
+
+- Fixed bug where corruption of the cache could happen upon switching project
+
 # V1.6.0
 
 - Fixed bug where chromedriver wasn't extracted on startup
