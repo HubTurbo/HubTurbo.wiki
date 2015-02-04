@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/4328341/6039580/56e38c94-aca3-11e4-960f-d3078fa2dc31.png)
+
 Setting up
 ---
 To use HubTurbo, you'll need:
@@ -18,12 +20,12 @@ Using HubTurbo
 
 ### [Panels](Working-with-Panels)
 
-![panels](https://cloud.githubusercontent.com/assets/4328341/5676721/a9a2ab9c-9815-11e4-9ded-000ca5655a81.png)
+![panels](https://cloud.githubusercontent.com/assets/4328341/6039619/9eb0f494-aca3-11e4-9916-f16e2937eeab.png)
 
 HubTurbo presents issues in *panels*, which are like little windows into GitHub's issue tracker. You can have as many panels as you want and can easily customise them to enhance your workflow.
 
 ### [Filters](Filtering-Issues)
 
-![filters](https://cloud.githubusercontent.com/assets/4328341/5676722/aba6eb9c-9815-11e4-9e49-b8f79e4a19d4.png)
+![filters](https://cloud.githubusercontent.com/assets/4328341/6039581/5a0c4d98-aca3-11e4-9db6-008814872975.png)
 
 HubTurbo uses the same search syntax as GitHub does for its panels, but takes it a step further, by extending it with more qualifiers and operators! You'll be able to precisely express queries, narrowing down the issues in panels to only the ones you're interested in.
