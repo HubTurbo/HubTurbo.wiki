@@ -1,3 +1,11 @@
+# V1.7.0
+
+- Fixed bug where panels did not show new issues
+- Log file size limited
+- Fixed bug with attempting to close the application before logging in
+- Upgraded ControlsFX and fixed visual bugs with dialogs
+- Renamed "Panel Sets" to "Boards"
+
 # V1.6.1
 
 - Fixed bug where corruption of the cache could happen upon switching project
