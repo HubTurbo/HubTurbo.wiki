@@ -25,3 +25,7 @@
 
 - Update [HubTurbo.xml](https://github.com/HubTurbo/AutoUpdater/blob/master/HubTurbo.xml) (both `serverURI` and `version`)
 - Commit (and optionally tag) in the same format as before
+
+## Housekeeping
+
+- Delete oldest [release](https://github.com/HubTurbo/HubTurbo/releases) (such that only 5 remain in total)
