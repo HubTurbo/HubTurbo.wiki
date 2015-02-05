@@ -1,3 +1,8 @@
+# V1.7.1
+
+- Automatic updates now pause while an update is in progress
+- The repository combobox now shows when an update is in progress
+
 # V1.7.0
 
 - Fixed bug where panels did not show new issues
