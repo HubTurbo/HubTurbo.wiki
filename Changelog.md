@@ -1,3 +1,10 @@
+# V1.8
+
+- Update timer is reset on every focus-triggered sync, and paused during syncing
+- More visual feedback when syncing, including new status bar
+- F5 will now trigger refresh even if focus is not on the issue list
+- Added failsafes for browser disconnection
+
 # V1.7.1
 
 - Automatic updates now pause while an update is in progress
