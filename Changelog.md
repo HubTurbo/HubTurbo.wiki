@@ -1,3 +1,7 @@
+# V1.9.1
+
+- Hotfix for index out of bounds exception
+
 # V1.9.0
 
 - Feed now contains comment updates
