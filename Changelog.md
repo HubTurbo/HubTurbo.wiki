@@ -1,4 +1,13 @@
-# V1.8
+# V1.9.0
+
+- Feed now contains comment updates
+- Dragging issues into filter box now shows similar issues
+- Issues with new comments will be highlighted until clicked
+- Browser window gains focus when appropriate
+- Added keyboard shortcut for jumping between filter box and issue cards
+- More details in logs
+
+# V1.8.0
 
 - Update timer is reset on every focus-triggered sync, and paused during syncing
 - More visual feedback when syncing, including new status bar
