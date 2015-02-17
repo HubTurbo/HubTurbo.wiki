@@ -1,3 +1,8 @@
+# V1.9.2
+
+- Fixed crashes on OS X due to Windows-specific code
+- Fixed bug where updates happened more often than intended
+
 # V1.9.1
 
 - Hotfix for index out of bounds exception
