@@ -28,4 +28,4 @@
 
 ## Housekeeping
 
-- Delete oldest [release](https://github.com/HubTurbo/HubTurbo/releases) (such that only 5 remain in total)
+- Delete oldest [release](https://github.com/HubTurbo/HubTurbo/releases) (such that only 5 major versions remain in total)
