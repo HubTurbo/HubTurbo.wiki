@@ -1,3 +1,8 @@
+# V1.9.4
+
+- Fixed bug with wrong window getting focus
+- Fixed bug where the window wouldn't get focus if minimized
+
 # V1.9.3
 
 - Fixed wrong Chrome window getting focus
