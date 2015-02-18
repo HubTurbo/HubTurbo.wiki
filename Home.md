@@ -7,6 +7,7 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information about i
     - [[UI Basics]]
     - [[Working with Panels]]
     - [[Filtering Issues]]
+    - [[Keyboard Shortcuts]]
 - Developer Guide
     - [[Development Environment]]
     - [[Instructions for Release]]
