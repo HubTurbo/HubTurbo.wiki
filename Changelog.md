@@ -1,3 +1,7 @@
+# V1.9.3
+
+- Fixed wrong Chrome window getting focus
+
 # V1.9.2
 
 - Fixed crashes on OS X due to Windows-specific code
