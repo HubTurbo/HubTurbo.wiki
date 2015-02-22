@@ -1,3 +1,10 @@
+# V2.0.0
+
+- Fixes for concurrency issues, such as when syncs happen repeatedly despite only being triggered once
+- Syncs won't be triggered if the project-switching box is clicked to bring HT into focus
+- Added hotkey for jumping to the comment box in the browser
+- When the browser view is reopened, the issue that caused the event will be shown
+
 # V1.9.4
 
 - Fixed bug with wrong window getting focus
