@@ -1,3 +1,8 @@
+# V2.0.1
+
+- Fixed bug where sync timer was at 10 seconds instead of 60
+- Fixed issue with clicking project-switching dropdown still causing a sync on Windows sometimes
+
 # V2.0.0
 
 - Fixes for concurrency issues, such as when syncs happen repeatedly despite only being triggered once
