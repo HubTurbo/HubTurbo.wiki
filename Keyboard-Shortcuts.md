@@ -18,7 +18,7 @@ These are universal shortcuts for HubTurbo.
 | Close|CTRL + w| Closes the panel in focus|
 | :soon:*Ma(__x__)imize HT Window*|*x*|Maximize HubTurbo Window|
 | :soon:*Mi(__n__)imize HT Window*|*n*|Minimize HubTurbo Window|
-| :soon:*Mi(__d__)sized HT Window*|*d*||
+| :soon:*Mi(__d__)sized HT Window*|*d*|Reverts to the default size of HubTurbo window|
 | :soon:*Automatically update filtered list*|*SPACE*|Update panel results based on applied filter(if any)|
 
 ## Navigation
