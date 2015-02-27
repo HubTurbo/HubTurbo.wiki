@@ -16,8 +16,8 @@ These are universal shortcuts for HubTurbo.
 | Create Panel|CTRL + n| Create a new panel to the right of current panel|
 | Create Panel (Left)|CTRL + SHIFT + n|Create a new panel to the left of current panel|
 | Close|CTRL + w| Closes the panel in focus|
-| :soon: *Ma**x**imize HT Window*|*xv|Maximize HubTurbo Window|
-| :soon: *Mi**n**imize HT Window*|*nv|Minimize HubTurbo Window|
+| :soon: *Ma**x**imize HT Window*|*x*|Maximize HubTurbo Window|
+| :soon: *Mi**n**imize HT Window*|*n*|Minimize HubTurbo Window|
 | :soon: *Mi**d**sized HT Window*|*d*|Reverts to the default size of HubTurbo window|
 | :soon: *Automatically update filtered list*|*SPACE*|Update panel results based on applied filter(if any)|
 
