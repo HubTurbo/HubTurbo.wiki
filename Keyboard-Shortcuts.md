@@ -41,8 +41,8 @@ The following shortcuts can be used while an issue is selected in the HubTurbo p
 | **Task**| **Shortcut**|**Explanation**|
 | ------------- |:-------------:| -----------|
 | Write new comment|c|Jump to Add comment box for issue loaded in Browser view|
-| :soon:*Manage issue (**l**)abels*|*l*|Manage labels for issue|
-| :soon:*Manage (**a**)ssignees for issue*|*a*|Manage assignees for issue|
-| :soon:*Set (**m**)ilestone for issue*|*m*|Manage milestones for issue|
+| :soon:*Manage issue (__l__)abels*|*l*|Manage labels for issue|
+| :soon:*Manage (__a__)ssignees for issue*|*a*|Manage assignees for issue|
+| :soon:*Set (__m__)ilestone for issue*|*m*|Manage milestones for issue|
 | :soon:*Set status to closed*|*sc (s followed by c)*|Change status of issue to 'closed'|
 | :soon:*Set status to open*|*so (s followed by o)*|Change status of issue to 'open'|
