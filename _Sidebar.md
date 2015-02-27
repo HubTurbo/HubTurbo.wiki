@@ -5,5 +5,6 @@
     - [[UI Basics]]
     - [[Working with Panels]]
     - [[Filtering Issues]]
+    - [[Keyboard Shortcuts]]
 - [[Changelog]]
 - [[Team]]
