@@ -1,3 +1,12 @@
+# V2.1.0
+
+- Updated chromedriver to 2.14
+- Fixed bug where browser view stopped responding after showing alerts
+- Fixed bug where the main HubTurbo application window wouldn't receive focus
+- Number of log files is now limited to 5
+- HubTurbo will only sync if the browser view has changed
+- Added additional logging and safety checks in case browser view stops responding
+
 # V2.0.1
 
 - Fixed bug where sync timer was at 10 seconds instead of 60
