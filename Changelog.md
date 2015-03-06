@@ -1,3 +1,8 @@
+# V2.1.1
+
+- `updated` filter no longer causes issue events to be downloaded on the UI thread
+- Ensured that chromedriver is updated when HubTurbo is installed via updater
+
 # V2.1.0
 
 - Updated chromedriver to 2.14
