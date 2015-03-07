@@ -1,4 +1,4 @@
 - JDK 1.8u20 or later
-- Eclipse Luna (recommended)
+- Eclipse Luna
     - Kepler with [Java 8 support package](http://eclipse.org/downloads/java8/) is also usable
 - Google Chrome 41 or later
