@@ -1,3 +1,9 @@
+# V2.1.2
+
+- Upgraded to JavaFX 8u40
+- Implemented navigation shortcuts
+- Fixed bug where project-switcher wouldn't show selected project
+
 # V2.1.1
 
 - `updated` filter no longer causes issue events to be downloaded on the UI thread
