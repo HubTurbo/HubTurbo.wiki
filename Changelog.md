@@ -1,3 +1,10 @@
+# V2.2.0
+
+- Implemented more navigation shortcuts
+- f/b now cycle back
+- Fixed bug where changes to issues weren't always being received
+- Fixed bug where clicking on panels themselves wouldn't give focus
+
 # V2.1.2
 
 - Upgraded to JavaFX 8u40
