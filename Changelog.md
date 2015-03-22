@@ -1,3 +1,13 @@
+# V2.3.0
+
+- Fixed long-standing issues with syncs taking much longer than required
+- Cache will temporarily be deleted on update
+- Implemented navigation shortcuts involving the filter box
+- Panels will now be scrolled to when navigated to with hotkeys
+- Fixed bug with `is:issue`
+- Fixed bugs with some hotkeys not working when focus is on issue list
+- Fixed bugs with double space hotkey
+
 # V2.2.0
 
 - Implemented more navigation shortcuts
