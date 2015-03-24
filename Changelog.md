@@ -7,6 +7,7 @@
 - Fixed bug with `is:issue`
 - Fixed bugs with some hotkeys not working when focus is on issue list
 - Fixed bugs with double space hotkey
+- Fixed bug where no panel would have focus on startup/switching project
 
 # V2.2.0
 
