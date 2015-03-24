@@ -1,6 +1,7 @@
 # V2.3.0
 
 - Fixed long-standing issues with syncs taking much longer than required
+- HubTurbo will automatically log in after the first time
 - Cache will temporarily be deleted on update
 - Implemented navigation shortcuts involving the filter box
 - Panels will now be scrolled to when navigated to with hotkeys
