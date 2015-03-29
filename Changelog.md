@@ -1,3 +1,10 @@
+# V2.4.0
+
+- Fixed a deadlock caused by switching repo right as the sync timer triggers
+- All progress dialogs now show the progress of downloads
+- Fixed F5 not working in filter box
+- Refined Esc behaviour in filter box
+
 # V2.3.0
 
 - Fixed long-standing issues with syncs taking much longer than required
