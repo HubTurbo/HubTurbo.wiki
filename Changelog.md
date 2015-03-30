@@ -1,3 +1,8 @@
+# V2.4.1
+
+- Fixed bug where more than 5 log files were produced
+- Fixed bug with space not applying filters
+
 # V2.4.0
 
 - Fixed a deadlock caused by switching repo right as the sync timer triggers
