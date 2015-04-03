@@ -1,3 +1,8 @@
+# V2.4.2
+
+- Fixed bug where closing a panel wouldn't transfer focus to another panel
+- Fixed bug where double space wouldn't transfer focus to the issue list
+
 # V2.4.1
 
 - Fixed bug where more than 5 log files were produced
