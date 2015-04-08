@@ -1,3 +1,11 @@
+# V2.5.0
+
+- Error handling for exceeding the API rate limit
+- Fixed assertion failures on startup
+- Fixed bugs where browser view would restart when clicking on an issue
+- Fixed focus issues with double space and the filter box
+- Fixed navigation keys sometimes not working
+
 # V2.4.2
 
 - Fixed bug where closing a panel wouldn't transfer focus to another panel
