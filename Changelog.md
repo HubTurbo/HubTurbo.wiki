@@ -1,3 +1,9 @@
+# V2.6.0
+
+- Cleaned up login process; browser is only shown on clicking an issue
+- Fixed progress bar updates being out of sync
+- Fixed issues with focus and hotkeys
+
 # V2.5.0
 
 - Error handling for exceeding the API rate limit
