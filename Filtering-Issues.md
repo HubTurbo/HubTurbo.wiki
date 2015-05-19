@@ -78,7 +78,6 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - [`title`](#title)
 - [`body`](#body)
 - [`milestone`](#milestone)
-- [`parent`](#parent)
 - [`label`](#label)
 - [`assignee`](#assignee)
 - [`author`](#author)
@@ -129,12 +128,6 @@ Matches all issues with a body (or description) containing the given string.
 
 Matches all issues associated with any milestones whose names contain the given string.
 
-### parent
-
-*Expects a number*
-
-Matches all issues with the parent issue identified by the given id number.
-
 ### label
 
 *Expects a string in the form `name`, `group.name`, or `group.`*
@@ -167,13 +160,13 @@ Matches all issues of the given state.
 
 ### has
 
-*Expects one of `label`, `milestone`, `assignee`, or `parent`*
+*Expects one of `label`, `milestone`, `assignee`
 
 Matches all issues possessing the given attribute.
 
 ### no
 
-*Expects one of `label`, `milestone`, `assignee`, or `parent`*
+*Expects one of `label`, `milestone`, `assignee`
 
 The negation of `has`. Matches all issues without the given attribute.
 
