@@ -1,7 +1,7 @@
 # V2.7.0
 
 - Rewrite of back end
-- Multiple repositories can be loaded at once via the `repo` qualifier
+- Multiple repositories can be loaded concurrently via the `repo` qualifier
 - A few missing features: feed, visual feedback, drag-and-drop
 
 # V2.6.0
