@@ -1,3 +1,9 @@
+# V2.7.0
+
+- Rewrite of back end
+- Multiple repositories can be loaded at once via the `repo` qualifier
+- A few missing features: feed, visual feedback, drag-and-drop
+
 # V2.6.0
 
 - Cleaned up login process; browser is only shown on clicking an issue
