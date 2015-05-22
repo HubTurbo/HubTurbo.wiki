@@ -98,6 +98,7 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - Date ranges are written using a relational operator (e.g. `>=2014-1-1`) or as a range (e.g. `2014-1-1 .. 2014-2-1`).
 - Numbers are assumed to be integers.
 - Number ranges are written using a relational operator (.e.g `>5`, `<=10`).
+- Repo IDs are written as `owner/name`
 
 ### id
 
@@ -203,7 +204,7 @@ Matches issues which were updated in the given number of hours. For example, `up
 
 ### repo
 
-*Expects a repo id in the format `owner/name`*
+*Expects a repo ID*
 
 Matches issues of the given repository. If omitted, will match issues of the default repository instead (not all repositories).
 
