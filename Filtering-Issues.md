@@ -209,9 +209,9 @@ Matches issues of the given repository. If omitted, will match issues of the def
 
 ## Incompatibilities
 
-HubTurbo's filter system is in a number of ways incompatible with GitHub's.
+HubTurbo's filter system is incompatible with GitHub's in a number of ways.
 
-- GitHub's filter system is site-wide and so contains qualifiers for matching repositories, language, etc. HubTurbo's filters are strictly for use with issues, so such qualifiers are inapplicable:
+- GitHub's filter system is site-wide and so contains qualifiers for matching repositories, language, etc. HubTurbo's filters are for local use only; while `repo` applies, most other GitHub qualifiers do not:
     + `language`
     + `is:public|private` (repository)
     + `team`
