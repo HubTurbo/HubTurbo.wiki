@@ -90,6 +90,7 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - [`is`](#is)
 - [`created`](#created)
 - [`updated`](#updated)
+- [`repo`](#repo)
 
 #### Formats
 
@@ -200,6 +201,12 @@ Matches issues which were created on a given date, or within a given date range.
 
 Matches issues which were updated in the given number of hours. For example, `updated:<24` would match issues updated in the last day. If a number `n` is given, it is implicitly translated to `<n`.
 
+### repo
+
+*Expects a repo id in the format `owner/name`*
+
+Matches issues of the given repository. If omitted, will match issues of the default repository instead (not all repositories).
+
 ## Incompatibilities
 
 HubTurbo's filter system is in a number of ways incompatible with GitHub's.
@@ -208,7 +215,6 @@ HubTurbo's filter system is in a number of ways incompatible with GitHub's.
     + `language`
     + `is:public|private` (repository)
     + `team`
-    + `repo`
 - A number of qualifiers are not implemented because they would require as-yet unimplemented features in HubTurbo.
     + `in:comment`
     + `comments:[number range]`
