@@ -17,6 +17,10 @@
 - Finish wizard
 - Upload JAR file to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
 
+## Update build.gradle
+
+- Update version number in [build.gradle](https://github.com/HubTurbo/HubTurbo/blob/master/build.gradle#L25)
+
 ## Document changes
 
 - Update the [changelog](https://github.com/HubTurbo/HubTurbo/wiki/Changelog)
