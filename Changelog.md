@@ -1,3 +1,12 @@
+# V2.8.0
+
+- Status bars for repository update operations
+- Fixed repository updates not being propagated
+- Fixed bugs with labels and other resources not appearing
+- UI optimisations
+- Fixed quirky browser behaviour and made it open on logic instead of on first click
+- User config directory is now called `settings`
+
 # V2.7.0
 
 - Rewrite of back end
