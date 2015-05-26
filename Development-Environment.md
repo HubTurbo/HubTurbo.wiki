@@ -1,4 +1,85 @@
-- JDK 1.8u40 or later
-- Eclipse Luna
-    - Kepler with [Java 8 support package](http://eclipse.org/downloads/java8/) is also usable
-- Google Chrome 41 or later
+
+## Requirements
+
+- Oracle JDK 1.8u40 or later
+- Eclipse Luna (or alternatives)
+    - IntelliJ IDEA 14
+    - Eclipse Kepler (with [Java 8 support package](http://eclipse.org/downloads/java8/))
+- Google Chrome 43 or later
+
+## Environment Setup
+
+### Eclipse
+
+An Eclipse project is provided in the repository, so setup is easiest with it.
+
+After cloning the project,
+
+- `File` > `Import` > `Existing projects into workspace`
+- `Select root directory` > `Browse`
+- Locate the project
+- `Finish`
+
+Eclipse may complain about access restrictions on JavaFX classes. This because they may not be available on other JDKs. We are developing for Oracle's, though, so we don't have to worry about this.
+
+To disable the restrictions:
+
+- `Windows` > `Preferences` > `Java` > `Compiler` > `Errors/Warnings`
+    - On OS X, `Eclipse` > `Preferences` > `Java` > `Compiler` > `Errors/Warnings`
+    - Alternatively, (`Project`) `Properties` > `Java Compiler` > `Errors/Warnings`
+- Find "Forbidden reference" (using the filter or otherwise)
+- `Forbidden reference (access rules)`: change to "Warning" or "Ignore"
+- Alternatively you can install e(fx)clipse, which does this for you.
+
+### IntelliJ IDEA
+
+A project for IntelliJ is not provided, but setting one up is fairly straightforward. We can import the provided Eclipse project.
+
+- `File` > `Import project`
+- `Next`
+- Choose where you want project files to be located
+- `Next`
+- Choose 1.8 for project SDK
+- `Finish`
+- `File` > `Project Structure`
+    - Under `Project`, change `Project language level` to 8
+    - Under `Modules` > `Sources`, change `src/test/java` to `Tests`
+- `Navigate` > `Class` > `UI`
+- `Run` > `Run`
+
+## Gradle
+
+HubTurbo may also be built via Gradle. This is for CI purposes.
+
+Given a fresh clone of the repository:
+
+- `gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
+- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`.
+
+## Troubleshooting
+
+**What now?**
+
+The [User Guide](https://github.com/HubTurbo/HubTurbo/wiki/Getting-Started) has lots of detail on how to use HubTurbo. Be sure to give it a quick read!
+
+**My IDE complains about diamond operator/lambda syntax not being supported!**
+
+This is due to support for the required language level (8) not being present or not being correctly set. Check the project setup dialog in your IDE.
+
+**Eclipse complains about JavaFX classes being restricted!**
+
+See the above section on Eclipse.
+
+**My IDE complains about package names! It expects that the package names be prefixed with `main.java.` or something similar.**
+
+This is likely due to the source folders not being recognised as such.
+
+Open the project setup dialog in your IDE and register the following directories as source directories:
+
+- `src/main/java`
+- `src/main/resources`
+- `src/test/java` (add this as a test directory if your IDE supports it)
+
+**My problem isn't listed here!**
+
+Feel free to ask for help on the [mailing list](https://groups.google.com/forum/#!forum/hubturbo-dev).
