@@ -66,6 +66,9 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 - `File` > `Project Structure`
     - Under `Project`, change `Project language level` to 8
     - Under `Modules` > `Sources`, change `src/test/java` to `Tests`
+
+**Afterwards**
+
 - `Navigate` > `Class` > `UI`
 - `Run` > `Run`
 
