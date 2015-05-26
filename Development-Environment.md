@@ -31,11 +31,33 @@ To disable the restrictions:
 - `Forbidden reference (access rules)`: change to "Warning" or "Ignore"
 - Alternatively you can install e(fx)clipse, which does this for you.
 
+### Gradle
+
+HubTurbo may also be built via Gradle. This is for CI purposes.
+
+Given a fresh clone of the repository:
+
+- `gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
+- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`.
+
 ### IntelliJ IDEA
 
-A project for IntelliJ is not provided, but setting one up is fairly straightforward. We can import the provided Eclipse project.
+A project for IntelliJ is not provided, but setting one up is fairly straightforward, given that we may import either the Gradle or Eclipse projects.
+
+**Gradle**
 
 - `File` > `Import project`
+- Select project directory
+- `Import project from existing model` > `Gradle`
+- `Next`
+- Choose where you want project files to be located
+- `Finish`
+
+**Eclipse**
+
+- `File` > `Import project`
+- Select project directory
+- `Import project from existing model` > `Eclipse`
 - `Next`
 - Choose where you want project files to be located
 - `Next`
@@ -46,15 +68,6 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
     - Under `Modules` > `Sources`, change `src/test/java` to `Tests`
 - `Navigate` > `Class` > `UI`
 - `Run` > `Run`
-
-## Gradle
-
-HubTurbo may also be built via Gradle. This is for CI purposes.
-
-Given a fresh clone of the repository:
-
-- `gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
-- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`.
 
 ## Troubleshooting
 
