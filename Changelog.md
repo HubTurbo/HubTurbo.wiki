@@ -1,5 +1,6 @@
 # V2.8.0
 
+- Re-enabled feed
 - Status bars for repository update operations
 - Fixed repository updates not being propagated
 - Fixed bugs with labels and other resources not appearing
