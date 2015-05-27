@@ -72,6 +72,12 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 - `Navigate` > `Class` > `UI`
 - `Run` > `Run`
 
+## Other Tools
+
+This is a listing of editor plugins or tools that may be helpful for contributing to HubTurbo.
+
+- [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065): CheckStyle is used to enforce [Google's Java coding standards](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). This provides IntelliJ integration, allowing you to view style violations in the editor.
+
 ## Troubleshooting
 
 **What now?**
