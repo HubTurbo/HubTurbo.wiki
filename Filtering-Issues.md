@@ -5,9 +5,9 @@ Don't worry, there isn't much syntax to learn!
 ## Contents
 
 - [Basics](#basics)
+- [Examples](#examples)
 - [Key Differences](#key-differences)
 - [Operators](#operators)
-- [Examples](#examples)
 - [Application](#application)
 - [Qualifiers](#qualifiers)
 - [Incompatibilities](#incompatibilities)
@@ -28,6 +28,28 @@ To very quickly summarise the key points in our own words:
     + A **meta-qualifier** changes the semantics of keywords or qualifiers. `in:title meow` will pick issues with the text `meow` in their titles only.
 - All of the above can be freely intermixed and combined with operators.
 
+## Examples
+
+The filter "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" may be expressed as:
+
+```
+assignee:john -state:closed (milestone:v0.1 OR milestone:v0.2)
+```
+
+"Open issues updated in the last day" may be expressed as:
+
+```
+is:open updated:<24
+```
+
+Viewing recently-updated, closed issues across multiple repositories is also easy:
+
+```
+(repo:hubturbo/hubturbo || repo:teammates/repo) updated:2 is:closed is:issue
+```
+
+The repository qualifiers need to be parenthesised because leaving out an operator implicitly inserts an AND there, and AND has a higher precedence than OR.
+
 ## Key Differences
 
 HubTurbo extends GitHub's search syntax in a number of ways.
@@ -41,7 +63,7 @@ A number of GitHub's qualifiers are not yet supported or [inapplicable](#incompa
 
 ## Operators
 
-Logical operators (AND, OR, NOT) may be used to combine qualifiers. This can be used to compose complex filters. If an operator is left out between two expressions, their conjunction is implicitly taken.
+Logical operators (AND, OR, NOT) may be used to combine qualifiers. This can be used to compose complex expressions. If an operator is left out between two qualifiers, it's taken to be AND.
 
 Operators may be written in any of the following forms:
 
@@ -49,21 +71,7 @@ Operators may be written in any of the following forms:
 - OR: `OR` `||` `|`
 - NOT: `NOT` `~` `!` `-`
 
-As in C-like languages, NOT is a prefix operator, AND and OR are infix and left-associative, and precedence goes: NOT > AND > OR.
-
-## Examples
-
-The filter "all issues assigned to John that aren't closed and are due in milestones v0.1 and v0.2" may be expressed as:
-
-```
-assignee:john -state:closed (milestone:v0.1 OR milestone:v0.2)
-```
-
-"open issues updated in the last day" may be expressed as:
-
-```
-is:open updated:<24
-```
+As in C-like languages, NOT is prefix, AND and OR are infix and left-associative, and precedence goes: NOT > AND > OR.
 
 ## Application
 
