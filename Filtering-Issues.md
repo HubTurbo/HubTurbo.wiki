@@ -45,10 +45,12 @@ is:open updated:<24
 Viewing recently-updated, closed issues across multiple repositories is also easy:
 
 ```
-(repo:hubturbo/hubturbo || repo:teammates/repo) updated:2 is:closed is:issue
+(repo:hubturbo/hubturbo || repo:teammates/repo) updated:2 ~is:open is:issue
 ```
 
 The repository qualifiers need to be parenthesised because leaving out an operator implicitly inserts an AND there, and AND has a higher precedence than OR.
+
+All this syntax is explained below!
 
 ## Key Differences
 
