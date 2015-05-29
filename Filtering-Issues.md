@@ -101,6 +101,7 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - [`created`](#created)
 - [`updated`](#updated)
 - [`repo`](#repo)
+- [`sort`](#sort)
 
 #### Formats
 
@@ -108,7 +109,8 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 - Date ranges are written using a relational operator (e.g. `>=2014-1-1`) or as a range (e.g. `2014-1-1 .. 2014-2-1`).
 - Numbers are assumed to be integers.
 - Number ranges are written using a relational operator (.e.g `>5`, `<=10`).
-- Repo IDs are written as `owner/name`
+- Repo ids are written as `owner/name`
+- Sorting keys are written as a comma-separated list of possibly-negated keys. For example, `repo, ~updated, -comments`. See `sort` for more information.
 
 ### id
 
@@ -196,9 +198,9 @@ Matches issues of a given issue type. Pull requests are loosely considered issue
 
 ### is
 
-*Expects one of `open`, `closed`, `pr`, `issue`, `merged`, or `unmerged`*
+*Expects one of `open`, `closed`, `pr`, `issue`, `merged`, `unmerged`, `read`, `unread`*
 
-Matches issues which are either open or closed, a pull request or an issue, or depending on their merged status if they are pull requests. Is partially an alias for `state` and `type`.
+Matches issues which are either open or closed, a pull request or an issue, depending on their merged status if they are pull requests, or read or unread. Is partially an alias for `state` and `type`.
 
 ### created
 
@@ -214,9 +216,15 @@ Matches issues which were updated in the given number of hours. For example, `up
 
 ### repo
 
-*Expects a repo ID*
+*Expects a repo id*
 
 Matches issues of the given repository. If omitted, will match issues of the default repository instead (not all repositories).
+
+### sort
+
+*Expects a comma-separated list of sorting keys. For example, `repo, ~updated, -comments`. Any negation operator can be used to invert them. Keys can be any of `comments`, `repo`, `updated`, `date` (an alias for `updated`), `id`, or a label group. Label groups can be disambiguated by appending a `.`.*
+
+Sorts a repository by the list of keys, going from left to right. Negated keys will reverse the ordering that they describe.
 
 ## Incompatibilities
 
@@ -228,7 +236,6 @@ HubTurbo's filter system is incompatible with GitHub's in a number of ways.
     + `team`
 - A number of qualifiers are not implemented because they would require as-yet unimplemented features in HubTurbo.
     + `in:comment`
-    + `comments:[number range]`
     + `closed:[date range]`
     + `mentions:[string]`
     + `commenter:[string]`
