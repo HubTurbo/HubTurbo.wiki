@@ -9,6 +9,7 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information about i
     - [[Filtering Issues]]
     - [[Keyboard Shortcuts]]
 - Developer Guide
+    - [[Architecture]]
     - [[Development Environment]]
     - [[Instructions for Release]]
 - [[Changelog]]
