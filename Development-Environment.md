@@ -4,7 +4,7 @@
 - [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u40 or later
 - [Eclipse Luna](https://www.eclipse.org/luna/) (or alternatives)
     - [IntelliJ IDEA 14](https://www.jetbrains.com/idea/)
-    - [Eclipse Kepler](http://www.eclipse.org/kepler/) (with [Java 8 support package](http://eclipse.org/downloads/java8/))
+    - [Eclipse Kepler](http://www.eclipse.org/kepler/) (with [Java 8 support package](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
 - [Google Chrome](http://www.google.com/chrome/) 43 or later
 
 ## Environment Setup
@@ -45,7 +45,7 @@ Given a fresh clone of the repository:
 
 ### IntelliJ IDEA
 
-A project for IntelliJ is not provided, but setting one up is fairly straightforward, given that we can use either the Gradle or Eclipse projects as a starting point.
+A project for IntelliJ is not provided, but setting one up is fairly straightforward. We can use the existing Gradle or Eclipse setups as a starting point.
 
 **Gradle**
 
@@ -77,7 +77,7 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 
 ## Other Tools
 
-This is a listing of editor plugins or tools that may be helpful for contributing to HubTurbo.
+This is a listing of editor plugins or tools which may be helpful for contributing to HubTurbo. *Their use is optional*; they just might make your life easier.
 
 - [e(fx)clipse](http://www.eclipse.org/efxclipse/index.html): Eclipse tooling for JavaFX. Includes a GUI for viewing and editing FXML.
 - [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065): used to enforce coding standards for the project. We use [Google's Java coding standards](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). This plugin integrates with IntelliJ, allowing you to view style violations in the editor.
