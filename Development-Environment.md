@@ -1,11 +1,11 @@
 
 ## Requirements
 
-- Oracle JDK 1.8u40 or later
-- Eclipse Luna (or alternatives)
-    - IntelliJ IDEA 14
-    - Eclipse Kepler (with [Java 8 support package](http://eclipse.org/downloads/java8/))
-- Google Chrome 43 or later
+- [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u40 or later
+- [Eclipse Luna](https://www.eclipse.org/luna/) (or alternatives)
+    - [IntelliJ IDEA 14](https://www.jetbrains.com/idea/)
+    - [Eclipse Kepler](http://www.eclipse.org/kepler/) (with [Java 8 support package](http://eclipse.org/downloads/java8/))
+- [Google Chrome](http://www.google.com/chrome/) 43 or later
 
 ## Environment Setup
 
@@ -20,6 +20,8 @@ After cloning the project,
 - Locate the project
 - `Finish`
 
+**Access Restrictions**
+
 Eclipse may complain about access restrictions on JavaFX classes. This because they may not be available on other JDKs. We are developing for Oracle's, though, so we don't have to worry about this.
 
 To disable the restrictions:
@@ -29,7 +31,8 @@ To disable the restrictions:
     - Alternatively, (`Project`) `Properties` > `Java Compiler` > `Errors/Warnings`
 - Find "Forbidden reference" (using the filter or otherwise)
 - `Forbidden reference (access rules)`: change to "Warning" or "Ignore"
-- Alternatively you can install e(fx)clipse, which does this for you.
+
+Alternatively you may install [e(fx)clipse](http://www.eclipse.org/efxclipse/index.html), which does this for you.
 
 ### Gradle
 
@@ -37,12 +40,12 @@ HubTurbo may also be built via Gradle. This is for CI purposes.
 
 Given a fresh clone of the repository:
 
-- `gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
+- `./gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
 - The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`.
 
 ### IntelliJ IDEA
 
-A project for IntelliJ is not provided, but setting one up is fairly straightforward, given that we may import either the Gradle or Eclipse projects.
+A project for IntelliJ is not provided, but setting one up is fairly straightforward, given that we can use either the Gradle or Eclipse projects as a starting point.
 
 **Gradle**
 
@@ -76,7 +79,8 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 
 This is a listing of editor plugins or tools that may be helpful for contributing to HubTurbo.
 
-- [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065): CheckStyle is used to enforce coding standards for the project. We use [Google's Java coding standards](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). This plugin integrates with IntelliJ, allowing you to view style violations in the editor.
+- [e(fx)clipse](http://www.eclipse.org/efxclipse/index.html): Eclipse tooling for JavaFX. Includes a GUI for viewing and editing FXML.
+- [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065): used to enforce coding standards for the project. We use [Google's Java coding standards](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). This plugin integrates with IntelliJ, allowing you to view style violations in the editor.
 
 ## Troubleshooting
 
