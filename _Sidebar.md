@@ -8,8 +8,9 @@
     - [[Keyboard Shortcuts]]
 - Developer Guide
     - [[Development Environment]]
+    - [[Workflow]]
     - [[Architecture]]
     - [[Design Decisions and Guidelines]]
-    - [[Instructions for Release]]
+    - [[Creating a Release]]
 - [[Changelog]]
 - [[Team]]
