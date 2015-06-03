@@ -12,7 +12,7 @@ It makes reference to many points first covered in [[Architecture]].
 
 When `Logic` has to notify the `UI` of some change that has occurred, however, it communicates via a Google Guava `EventBus`, sending an `Event` subclass. This way `Logic` can communicate with arbitary parts of the `UI` via event handlers registered there.
 
-An alternative way of communication from `Logic` to `UI`, or `UI` to another part of `UI`, is via the UI singleton instance. This is primarily for triggering events, though, and should not be used if it introduces unwanted coupling.
+An alternative way of communication from `Logic` to `UI`, or `UI` to another part of `UI`, is via the UI singleton instance. This is primarily for triggering events, though, and should not be used for other purposes as it increases coupling.
 
 ## `Optional`
 
