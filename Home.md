@@ -10,8 +10,9 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information about i
     - [[Keyboard Shortcuts]]
 - Developer Guide
     - [[Development Environment]]
+    - [[Workflow]]
     - [[Architecture]]
     - [[Design Decisions and Guidelines]]
-    - [[Instructions for Release]]
+    - [[Creating a Release]]
 - [[Changelog]]
 - [[Team]]
