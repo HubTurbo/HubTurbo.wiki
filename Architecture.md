@@ -50,7 +50,7 @@ The user interface is implemented in an intuitive hierarchical fashion. Much lik
 
 # Filters
 
-![ast](https://cloud.githubusercontent.com/assets/4328341/7933517/2c6005b8-0952-11e5-9d1e-6635d4558782.png)
+![ast](https://cloud.githubusercontent.com/assets/4328341/7954121/19ce6af4-09ff-11e5-9e47-ec616b04137a.png)
 
 Filtering is implemented via a tiny external [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) written in Java. Language expressions consist of a series of predicates (called *qualifiers* in GitHub parlance), composed with operators. Issues are then checked against these expressions to determine if they match.
 
