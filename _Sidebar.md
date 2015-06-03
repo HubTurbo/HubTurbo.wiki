@@ -7,8 +7,9 @@
     - [[Filtering Issues]]
     - [[Keyboard Shortcuts]]
 - Developer Guide
-    - [[Architecture]]
     - [[Development Environment]]
+    - [[Architecture]]
+    - [[Design Decisions and Guidelines]]
     - [[Instructions for Release]]
 - [[Changelog]]
 - [[Team]]
