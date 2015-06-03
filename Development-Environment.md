@@ -75,6 +75,12 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 - `Navigate` > `Class` > `UI`
 - `Run` > `Run`
 
+## What now?
+
+The [User Guide](https://github.com/HubTurbo/HubTurbo/wiki/Getting-Started) has lots of detail on how to use HubTurbo. Be sure to give it a quick read!
+
+After that, check out the documentation on [architecture](https://github.com/HubTurbo/HubTurbo/wiki/Architecture) and [design](https://github.com/HubTurbo/HubTurbo/wiki/Design-Decisions-and-Guidelines) for an overview of the codebase, and why it's the way it is. Read about the [workflow](https://github.com/HubTurbo/HubTurbo/wiki/Workflow) once you are ready to contribute.
+
 ## Other Tools
 
 This is a listing of editor plugins or tools which may be helpful for contributing to HubTurbo. *Their use is optional*; they just might make your life easier.
@@ -83,10 +89,6 @@ This is a listing of editor plugins or tools which may be helpful for contributi
 - [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065): used to enforce coding standards for the project. We use [Google's Java coding standards](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). This plugin integrates with IntelliJ, allowing you to view style violations in the editor.
 
 ## Troubleshooting
-
-**What now?**
-
-The [User Guide](https://github.com/HubTurbo/HubTurbo/wiki/Getting-Started) has lots of detail on how to use HubTurbo. Be sure to give it a quick read!
 
 **My IDE complains about diamond operator/lambda syntax not being supported!**
 
