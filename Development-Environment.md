@@ -47,7 +47,7 @@ Given a fresh clone of the repository:
 
 A project for IntelliJ is not provided, but setting one up is fairly straightforward. We can use the existing Gradle or Eclipse setups as a starting point.
 
-**Gradle**
+**Importing Gradle setup**
 
 - `File` > `Import project`
 - Select project directory
@@ -56,7 +56,7 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 - Choose where you want project files to be located
 - `Finish`
 
-**Eclipse**
+**Importing Eclipse setup**
 
 - `File` > `Import project`
 - Select project directory
