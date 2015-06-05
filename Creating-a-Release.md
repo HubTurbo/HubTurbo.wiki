@@ -64,5 +64,5 @@ IntelliJ instructions don't seem to work?
 
 ## Housekeeping
 
-- Delete old [releases](https://github.com/HubTurbo/HubTurbo/releases), so only the last 5 minor versions remain
+- Delete old [releases](https://github.com/HubTurbo/HubTurbo/releases) so only the last 5 minor versions remain
 - **Warning**: do not delete the version that [HubTurbo.xml](https://github.com/HubTurbo/AutoUpdater/blob/master/HubTurbo.xml) relies on! The latest public release may have been some time back.
