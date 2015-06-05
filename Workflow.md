@@ -18,4 +18,4 @@ To provide a quick summary:
 
 Please refer to the TEAMMATES documentation [here](https://github.com/TEAMMATES/repo/blob/master/devdocs/process.md) for more details.
 
-If you need any clarification on the workflow, you may also post in the [mailing list](https://groups.google.com/forum/#!forum/hubturbo-dev).
+If you need any clarification on the workflow, you may also post in the [mailing list](https://groups.google.com/forum/#!forum/hubturbo-contributors).
