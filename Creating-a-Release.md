@@ -3,14 +3,18 @@
 - Close completed issues and put them under the appropriate milestone
 - Issues which weren't finished should be moved to the next milestone
 
-## Update build.gradle
+## Document changes
 
-- Update version number in [build.gradle](https://github.com/HubTurbo/HubTurbo/blob/master/build.gradle#L25)
+- Update the [changelog](https://github.com/HubTurbo/HubTurbo/wiki/Changelog)
 
-## Tag the release
+## Bump version numbers
 
-- Change version number in `ui.UI`
-- Commit and tag, in the following format: `VMAJOR.MINOR.PATCH`
+- Update version number in [build.gradle](https://github.com/HubTurbo/HubTurbo/blob/master/build.gradle)
+- Update version number in [`ui.UI`](https://github.com/HubTurbo/HubTurbo/blob/master/src/main/java/ui/UI.java)
+
+## Tag
+
+- Commit, then tag in the following format: `VMAJOR.MINOR.PATCH`
     - Replace `MAJOR`, `MINOR`, and `PATCH` with version numbers
     - No leading zeroes (i.e. `1` instead of `01`)
     - Example: `V0.12.1`
@@ -23,17 +27,18 @@
 
 - `File` > `Export` > `Runnable JAR file`
 - `Extract required libraries into generated JAR` **(important!)**
-- Name the JAR file in the format: `resource-vMAJOR.MINOR.PATH.jar`
+- Name the JAR file in the format: `resource-vMAJOR.MINOR.PATCH.jar`
 - Finish wizard
 
 **Gradle**
 
 - `./gradlew build`
-- The JAR will be in `build/libs/HubTurbo-x.x.x-all`.
+- The JAR will be in `build/libs/HubTurbo-x.x.x-all`
+- Rename it as needed
 
 <!--
 
-IntelliJ instructions only seem to work sporadically?
+IntelliJ instructions don't seem to work?
 
 **IntelliJ IDEA**
 
@@ -52,15 +57,12 @@ IntelliJ instructions only seem to work sporadically?
 
 - Upload JAR file to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
 
-## Document changes
-
-- Update the [changelog](https://github.com/HubTurbo/HubTurbo/wiki/Changelog)
-
 ## Enable automatic updates
 
 - Update [HubTurbo.xml](https://github.com/HubTurbo/AutoUpdater/blob/master/HubTurbo.xml) (both `serverURI` and `version`)
-- Commit (and optionally tag) in the same format as before
+- Commit in the same format as before
 
 ## Housekeeping
 
-- Delete oldest [release](https://github.com/HubTurbo/HubTurbo/releases) (such that only 5 major versions remain in total)
+- Delete old [releases](https://github.com/HubTurbo/HubTurbo/releases), so only the last 5 minor versions remain
+- **Warning**: do not delete the version used in [HubTurbo.xml](https://github.com/HubTurbo/AutoUpdater/blob/master/HubTurbo.xml)! The latest public release may have been some time back.
