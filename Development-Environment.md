@@ -86,7 +86,6 @@ After that, check out the documentation on [architecture](https://github.com/Hub
 This is a listing of editor plugins or tools which may be helpful for contributing to HubTurbo. *Their use is optional*; they just might make your life easier.
 
 - [e(fx)clipse](http://www.eclipse.org/efxclipse/index.html): Eclipse tooling for JavaFX. Includes a GUI for viewing and editing FXML.
-- [CheckStyle-IDEA](https://plugins.jetbrains.com/plugin/1065): used to enforce coding standards for the project. We use [Google's Java coding standards](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). This plugin integrates with IntelliJ, allowing you to view style violations in the editor.
 
 ## Troubleshooting
 
