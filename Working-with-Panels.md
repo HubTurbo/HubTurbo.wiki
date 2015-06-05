@@ -5,10 +5,10 @@ HubTurbo presents issues in vertically-arranged, flexible panels. You can create
 Panels can be added easily, from the menu or via hotkeys. Hotkeys are available for adding both left and right of the current panel for efficiency.
 
 - `Panels > Create Panel` to add a panel on the right.
-    - `Ctrl + N` will do the same.
+    - `Ctrl + P` will do the same.
 
 - `Panels > Create Panel (Left)` to add a panel on the left.
-    - `Ctrl + Shift + N` will do the same.
+    - `Ctrl + Shift + P` will do the same.
 
 ### Closing a Panel <a name="close"></a>
 
