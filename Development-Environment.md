@@ -9,6 +9,10 @@
 
 ## Environment Setup
 
+### Check out current `master`
+
+Development of HubTurbo moves fairly quickly. The `master` branch is generally always slightly ahead of the released version and contains features which will go into the next version, so you should check it out and build it to get started.
+
 ### Eclipse
 
 An Eclipse project is provided in the repository, so setup is easiest with it.
