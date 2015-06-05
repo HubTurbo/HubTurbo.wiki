@@ -45,7 +45,7 @@ is:open updated:<24
 Viewing recently-updated, closed issues across multiple repositories is also easy:
 
 ```
-(repo:hubturbo/hubturbo || repo:teammates/repo) updated:2 ~is:open is:issue
+(repo:hubturbo/hubturbo | repo:teammates/repo) updated:2 ~is:open is:issue
 ```
 
 The repository qualifiers need to be parenthesised because leaving out an operator implicitly inserts an AND there, and AND has a higher precedence than OR.
@@ -56,8 +56,8 @@ All this syntax is explained below!
 
 HubTurbo extends GitHub's search syntax in a number of ways.
 
-- Boolean operators are supported for all qualifiers. `assignee:alice OR assignee:bob` will show issues which match either qualifier in a panel.
-- Parentheses can be used for grouping. `(assignee:alice OR assignee:bob) AND state:open` will show open issues assigned to either Alice or Bob.
+- Boolean operators are supported for all qualifiers. `assignee:alice | assignee:bob` will show issues which match either qualifier in a panel.
+- Parentheses can be used for grouping. `(assignee:alice || assignee:bob) && state:open` will show open issues assigned to either Alice or Bob.
 - Quotation marks can additionally be used to specify search keywords containing spaces. For example, `"test case"` will match issues containing the string `test case`, space included.
 - Additional qualifiers are available, for example `has` and `updated`.
 
