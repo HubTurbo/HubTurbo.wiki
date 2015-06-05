@@ -3,6 +3,10 @@
 - Close completed issues and put them under the appropriate milestone
 - Issues which weren't finished should be moved to the next milestone
 
+## Update build.gradle
+
+- Update version number in [build.gradle](https://github.com/HubTurbo/HubTurbo/blob/master/build.gradle#L25)
+
 ## Tag the release
 
 - Change version number in `ui.UI`
@@ -47,10 +51,6 @@ IntelliJ instructions only seem to work sporadically?
 **Afterwards**
 
 - Upload JAR file to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
-
-## Update build.gradle
-
-- Update version number in [build.gradle](https://github.com/HubTurbo/HubTurbo/blob/master/build.gradle#L25)
 
 ## Document changes
 
