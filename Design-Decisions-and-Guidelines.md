@@ -30,7 +30,7 @@ Much of the back end is written in functional style, favouring immutability. The
 - Immutable objects are thread-safe by default. This greatly simplifies things in the presence of concurrency.
 - Immutability makes the flow of data through code explicit. Pure functions are easier to reason about in isolation.
 - As explicit return values are preferred to updating internal state, immutable interfaces are easier to test.
-- With the right interfaces, functionality can be trivially composed. See the use of `CompletableFuture` in `Logic` and `RepoIO` for examples of asynchronous 'actions' being strung together by chaining method calls.
+- Well-designed interfaces allow maximum composition of functionality. A good example of this is in the use of `CompletableFuture` in `Logic` and `RepoIO`, where asynchronous actions are strung together by chaining method calls.
 
 General tips:
 
@@ -43,10 +43,11 @@ Sometimes immutability is inapplicable, for example if the UI is inherently stat
 
 ## Thread-safety
 
-In general, immutable interfaces are trivially thread-safe. In the presence of state, however, thread-safety can be very tricky to reason about, due to the implicit nature of the thread that a particular block of code is executing in.
+In general, immutable interfaces are trivially thread-safe. In the presence of state, however, thread-safety can be very tricky to reason about, due to the implicitness of the thread that a particular block of code executes in.
 
-- Try to ensure by design that the effects of multiple threads *cannot* interfere. If two threads do not modify the same state, there cannot be race conditions between them.
+- Try to ensure by design that multiple threads *cannot* interfere. Keep the effects of threads as encapsulated as possible. If two threads only work on their own queues and do not modify the same state, there cannot be race conditions between them.
 - Stopping threads in Java is *cooperative*. This means that it is not in general possible to stop a concurrent task *now* with any guarantee. That should be kept in mind when designing interactions between threads.
-- When the effects of multiple threads *can* interfere, some kind of synchronisation policy must be considered.
-    + Thread confinement is a simple option: where possible, confine field updates to a single thread, even if they may oringate from multiple threads. The JavaFX UI thread is a great candidate for this with `Platform.runLater`.
+- When the effects of multiple threads *may* interfere, some kind of synchronisation policy *must* be considered.
+    + Thread confinement is a simple option: where possible, confine state to a single thread, even if the statefulness might originate from multiple threads. The JavaFX UI thread is a great candidate for this with `Platform.runLater`.
     + In all other cases, ensure that explicit synchronisation is used.
+    + Never assume that a class is thread-safe. The documentation on the class should be consulted to find out its synchronisation policy.
