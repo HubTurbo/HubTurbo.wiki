@@ -109,4 +109,4 @@ Open the project setup dialog in your IDE and register the following directories
 
 **My problem isn't listed here!**
 
-Feel free to ask for help on the [mailing list](https://groups.google.com/forum/#!forum/hubturbo-dev).
+Feel free to ask for help on the [mailing list](https://groups.google.com/forum/#!forum/hubturbo-contributors).
