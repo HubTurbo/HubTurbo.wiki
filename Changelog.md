@@ -1,12 +1,17 @@
 # V2.8.0
 
 - Re-enabled feed
+- Read and unread status for issues
+- `id` qualifier now supports number ranges
+- New `sort` qualifier, which supports sorting by many different keys
 - Status bars for repository update operations
+- Repositories now refresh periodically
 - Fixed repository updates not being propagated
 - Fixed bugs with labels and other resources not appearing
 - UI optimisations
 - Fixed quirky browser behaviour and made it open on logic instead of on first click
 - User config directory is now called `settings`
+- CI and extensive test coverage
 
 # V2.7.0
 
