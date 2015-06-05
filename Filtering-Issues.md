@@ -25,7 +25,7 @@ To very quickly summarise the key points in our own words:
 - Filters contain **keywords**, **qualifiers**, and **meta-qualifiers**.
     + A **keyword** is a search term which matches issue text. The filter `cats dogs` will pick issues containing both the words `cats` and `dogs`.
     + A **qualifier** is a search term which matches metadata instead of text. `label:red` will match issues with the label `red`.
-    + A **meta-qualifier** changes the semantics of keywords or qualifiers. `in:title meow` will pick issues with the text `meow` in their titles only. `repo:hubturbo/hubturbo` will search in a particular repository, loading it if it's not already loaded.
+    + A **meta-qualifier** changes the semantics of keywords or qualifiers. `in:title meow` will pick issues with the text `meow` in their titles only. `repo:...` will search in a particular repository, loading it if it's not already loaded.
 - All of the above can be freely intermixed and combined with operators.
 
 ## Examples
