@@ -114,9 +114,9 @@ This will not work for ambiguous expressions (containing OR or NOT operators) an
 
 ### id
 
-*Expects a number*
+*Expects a number or number range*
 
-Matches the issue with the given id number.
+Matches the issue with the given id number, or issues with ids in the given range.
 
 ### keyword
 
