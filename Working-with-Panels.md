@@ -31,7 +31,7 @@ A collection of panels is called a board. HubTurbo has ways to manage them as we
 
 - The current board will be saved when you quit the application.
 
-- You may also save a board under a name via `Boards > Save`. Names are local to repositories.
+- You may also save a board under a name via `Boards > Save`.
 
 ### Opening a Board
 
