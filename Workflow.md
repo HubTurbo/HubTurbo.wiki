@@ -3,7 +3,9 @@
 
 The development workflow is a simplified version of the one used in [TEAMMATES](https://github.com/TEAMMATES/repo/blob/master/devdocs/process.md).
 
-To provide a quick summary:
+The `master` branch always contains the latest stable code.
+
+To provide a quick summary of the entire process:
 
 1. Create an issue, or select one to handle. Get the go-ahead to do it from someone on the dev team.
 2. Create a branch named "Issue`X`", where `X` is the number of the issue. This will be on your fork if you are not a collaborator, and on this repository otherwise.
