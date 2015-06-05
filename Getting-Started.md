@@ -10,7 +10,9 @@ To use HubTurbo, you'll need:
 
 Once you have everything, grab the installer [here](https://github.com/HubTurbo/AutoUpdater/releases/download/V0.9.0/HubTurbo.jar). It will install HubTurbo and keep it up-to-date.
 
-When it starts, you'll be presented with a login dialog. Point HubTurbo at the repository you want it to use by providing the repository URL and your GitHub account details. 
+When it starts, you'll be presented with a login dialog. Point HubTurbo at the repository you want it to use by providing the repository URL and your GitHub account details.
+
+![login](https://cloud.githubusercontent.com/assets/4328341/8002317/4b13fd7a-0ba0-11e5-892c-a19761922a79.png)
 
 That's it -- you're now all set to start using HubTurbo!
 
