@@ -2,7 +2,7 @@ HubTurbo loosely follows an MVC architecture.
 
 ## Model
 
-![m](https://cloud.githubusercontent.com/assets/4328341/7933502/194a5e4c-0952-11e5-8427-df15ac5a21cf.png)
+![m](https://cloud.githubusercontent.com/assets/4328341/8007776/b51b84ba-0bd0-11e5-8b9b-5e7cbeb329c4.png)
 
 The above diagram is of the so-called 'back end', or the 'M' in MVC: application logic that isn't directly tied to JavaFX. These components are responsible for the end-to-end process of loading repositories, fetching updates to issues, caching, and so on.
 
@@ -40,7 +40,7 @@ Subclassing `RepoStore` may be used to implement an alternative store.
 
 ## Views and Controllers
 
-![vc](https://cloud.githubusercontent.com/assets/4328341/7933500/17632c4e-0952-11e5-92fb-ad64449b87a6.png)
+![vc](https://cloud.githubusercontent.com/assets/4328341/8007770/a8ea4d20-0bd0-11e5-8b4e-9e4ec63a53e6.png)
 
 HubTurbo's user interface is implemented using JavaFX. The 'V' and 'C' in MVC, views and controllers, are conflated here, and are essentially the same thing in the current implementation. Future work could involve better conceptual separation with FXML.
 
@@ -48,7 +48,7 @@ The user interface is implemented in an intuitive hierarchical fashion. Much lik
 
 # Filters
 
-![ast](https://cloud.githubusercontent.com/assets/4328341/7954121/19ce6af4-09ff-11e5-9e47-ec616b04137a.png)
+![ast](https://cloud.githubusercontent.com/assets/4328341/8007781/b73770d8-0bd0-11e5-80d3-b0ad998933f6.png)
 
 Filtering is implemented via a tiny external [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) written in Java. Language expressions consist of a series of predicates (called *qualifiers* in GitHub parlance), composed with operators. Issues are then checked against these expressions to determine if they match.
 
