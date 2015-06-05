@@ -45,6 +45,7 @@ HubTurbo may also be built via Gradle. This is for CI purposes.
 Given a fresh clone of the repository:
 
 - `./gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
+    - On Windows Gradle may take up significant memory while running. Close the window when you are done to release it.
 - The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`.
 
 ### IntelliJ IDEA
