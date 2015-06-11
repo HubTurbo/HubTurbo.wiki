@@ -1,18 +1,27 @@
-The development workflow is a simplified version of the one used in [TEAMMATES](https://github.com/TEAMMATES/repo/blob/master/devdocs/process.md). The `master` branch always contains the latest stable code.
+Notes:
+* The development workflow is a simplified version of the one used in [TEAMMATES](https://github.com/TEAMMATES/repo/blob/master/devdocs/process.md). 
+* The `master` branch always contains the latest stable code.
 
-To provide a quick summary of the entire process:
+## Workflow for new contributors
 
-1. Create an issue, or select one to handle. Get the go-ahead to do it from someone on the dev team.
-2. Branch off `master`. The branch should be named "IssueX", where `X` is the number of the issue. It will be on your fork if you are not a collaborator, and on this repository otherwise.
-3. Implement your changes. Run tests locally and ensure that there are no failures or style violations.
-4. Push your changes to the branch.
-5. Create a pull request to `master`.
-    - The name of the PR should be in the format "TITLE #X", where `TITLE` is the title of the issue you selected, and `X` is its number.
-    - The body of the PR should include the text "Fixes #X" [or something similar](https://github.com/blog/1506-closing-issues-via-pull-requests) to close the issue when the PR is merged.
+First, 
+* Join the [contributor mailing list](https://groups.google.com/forum/#!forum/hubturbo-contributors).
+* Create a fork of the repo. 
+
+Fixing issues:
+
+1. Select an issue to handle. For your first issue, select an issue labelled `difficulty.beginner`. Optionally, you may discuss the issue using the issue tracker to see if your intended solution is suitable. 
+2. Create a branch off the `master` branch. The branch should be named "IssueX", where `X` is the number of the issue. e.g. `Issue123`
+3. Implement your changes in the created branch. Run tests locally and ensure that there are no failures or style violations.
+4. Push your changes to your fork.
+5. Create a pull request against the `master` branch of the main repo.
+    - The name of the PR should be in the format "TITLE #X", where `TITLE` is the title of the issue you selected, and `X` is its number. e.g. `Sorting order is incorrect #123`
+    - The description of the PR should include the text "Fixes #X" e.g. `Fixes #123` [or something similar](https://github.com/blog/1506-closing-issues-via-pull-requests) to auto-close the issue when the PR is merged.
     - You don't have to wait until your changes are ready to do this. Feel free to use the PR to discuss any difficulties you run into, or any clarification you need.
-7. When ready, get someone on the dev team to review it.
+7. When ready, get someone on the dev team to review it. You can request a review by adding a comment to the PR.
 8. The reviewer will merge it when he/she is satisfied.
 
-Please refer to the TEAMMATES documentation [here](https://github.com/TEAMMATES/repo/blob/master/devdocs/process.md) for more details.
-
 If you need any clarification on the workflow, you may also post in the [mailing list](https://groups.google.com/forum/#!forum/hubturbo-contributors).
+
+## Workflow for developers
+Similar to above, but you'll be pushing to the main repo. You can also create new issues, label issues, and review code from others.
