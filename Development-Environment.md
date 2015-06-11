@@ -40,13 +40,13 @@ Alternatively you may install [e(fx)clipse](http://www.eclipse.org/efxclipse/ind
 
 ### Gradle
 
-HubTurbo may also be built via Gradle. This is for CI purposes.
+HubTurbo may also be built using [Gradle](https://gradle.org/). We use Gradle and [Travis](https://travis-ci.org/) for [Continuous Integration (CI)](http://www.thoughtworks.com/continuous-integration) purposes.
 
 Given a fresh clone of the repository:
 
 - `./gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
     - On Windows Gradle may take up significant memory while running. Close the window when you are done to release it.
-- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`.
+- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`. Simply double-click that file to run.
 
 ### IntelliJ IDEA
 
