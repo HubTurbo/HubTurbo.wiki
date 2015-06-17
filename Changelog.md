@@ -1,3 +1,13 @@
+# V2.9.0
+
+- `updated` filter now differentiates between issue event actors by ignoring own events
+- Attached implicit sorting by last updated time to `updated` filter
+- Remapped keyboard shortcut for mark as read
+- Corrected keyboard shortcut for creating left panel
+- More robust switching between bView and pView
+- Test cases are now compatible with Windows
+- Eclipse project files fixed
+
 # V2.8.0
 
 - Re-enabled feed
