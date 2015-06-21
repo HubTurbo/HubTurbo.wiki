@@ -26,14 +26,14 @@
 
 - `File` > `Export` > `Runnable JAR file`
 - `Extract required libraries into generated JAR` **(important!)**
-- Name the JAR file in the format: `resource-vMAJOR.MINOR.PATCH.jar`
+- Name the JAR in the format: `resource-vMAJOR.MINOR.PATCH.jar`
 - Finish wizard
 
 **Gradle**
 
 - `./gradlew build`
 - The JAR will be in `build/libs/HubTurbo-x.x.x-all`
-- Name the JAR file in the format: `resource-vMAJOR.MINOR.PATCH.jar`
+- Name the JAR in the format: `resource-vMAJOR.MINOR.PATCH.jar`
 
 <!--
 
@@ -54,7 +54,7 @@ IntelliJ instructions don't seem to work?
 
 **Afterwards**
 
-- Upload JAR file to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
+- Upload JAR to [Releases](https://github.com/HubTurbo/HubTurbo/releases/new) under the tag you just created
 
 ## Enable automatic updates
 
