@@ -15,7 +15,6 @@
 ## Tag
 
 - Commit, then tag in the following format: `VMAJOR.MINOR.PATCH`
-    - Replace `MAJOR`, `MINOR`, and `PATCH` with version numbers
     - No leading zeroes (i.e. `1` instead of `01`)
     - Example: `V0.12.1`
 - `git push`
@@ -34,7 +33,7 @@
 
 - `./gradlew build`
 - The JAR will be in `build/libs/HubTurbo-x.x.x-all`
-- Rename it as needed
+- Name the JAR file in the format: `resource-vMAJOR.MINOR.PATCH.jar`
 
 <!--
 
