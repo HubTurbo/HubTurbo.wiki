@@ -6,15 +6,15 @@ Pressing <kbd>L</kbd> after selecting an item brings up the Label Picker.
 
 The Label Picker is split into 2 parts, the part above the text field shows the labels that are currently applied to the particular item. The part below the text field shows all the labels that current exist in the repository. 
 
-Clicking on labels in either part toggles their state
+Clicking on labels in either part toggles their state. 
 
 [[images/label-picker/2.gif]]
 
-Typing in the text field highlights the labels that contain the query
+Typing in the text field highlights the labels that contain the query. 
 
 [[images/label-picker/3.png]]
 
-Press <kbd>Space</kbd> to toggle the highlighted label and then you can move on to add/remove other labels
+Press <kbd>Space</kbd> to toggle the highlighted label and then you can move on to add/remove other labels. 
 
 [[images/label-picker/4.png]]
 
