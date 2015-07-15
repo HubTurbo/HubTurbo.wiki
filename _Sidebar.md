@@ -3,6 +3,7 @@
 - User Guide
     - [[Getting Started]]
     - [[UI Basics]]
+    - [[Label Picker]]
     - [[Working with Panels]]
     - [[Filtering Issues]]
     - [[Keyboard Shortcuts]]
