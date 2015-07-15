@@ -5,6 +5,7 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information about i
 - User Guide
     - [[Getting Started]]
     - [[UI Basics]]
+    - [[Label Picker]]
     - [[Working with Panels]]
     - [[Filtering Issues]]
     - [[Keyboard Shortcuts]]
