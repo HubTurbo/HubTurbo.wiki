@@ -1,10 +1,10 @@
 Here we'll get an overview of the essential parts of HubTurbo's user interface.
 
-![](https://cloud.githubusercontent.com/assets/4328341/6039580/56e38c94-aca3-11e4-960f-d3078fa2dc31.png)
+[[images/ui-basics/1.png]]
 
 HubTurbo's interface is split in two. These parts are the **panel view** and the **browser view**.
 
-![annotated](https://cloud.githubusercontent.com/assets/4328341/5657740/a582866e-972e-11e4-8185-ef5b78419fee.png)
+[[images/ui-basics/2.png]]
 
 The **panel view** displays panels of issues, serving as an overview of the issue tracker. HubTurbo is meant to be used alongside GitHub, so the **browser view** generally shows a GitHub page; for example, clicking on an issue in a panel will navigate to its page in the browser view.
 
