@@ -2,8 +2,10 @@
 ## Requirements
 
 - [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u45 or later
-- [Eclipse Mars or later](https://www.eclipse.org/mars/) (or alternatives)
-    - [IntelliJ IDEA 14 or later](https://www.jetbrains.com/idea/)
+- [Eclipse Mars](https://www.eclipse.org/mars/) or later
+    - For Eclipse, please install [Buildship Gradle Integration](http://marketplace.eclipse.org/content/buildship-gradle-integration)
+    - Alternative IDE
+    - [IntelliJ IDEA 14](https://www.jetbrains.com/idea/) or later
 - [Google Chrome](http://www.google.com/chrome/) 43 or later
 
 ## Environment Setup
@@ -14,28 +16,15 @@ Development of HubTurbo moves fairly quickly. The `master` branch is generally a
 
 ### Eclipse
 
-An Eclipse project is provided in the repository, so setup is easiest with it.
+Please install [Buildship Gradle Integration](http://marketplace.eclipse.org/content/buildship-gradle-integration) first. 
 
 After cloning the project,
 
-- `File` > `Import` > `Existing projects into workspace`
+- `File` > `Import` > `Gradle` > `Gradle Project`
+- `Next`
 - `Select root directory` > `Browse`
 - Locate the project
 - `Finish`
-
-**Access Restrictions**
-
-Eclipse may complain about access restrictions on JavaFX classes. This because they may not be available on other JDKs. We are developing for Oracle's, though, so we don't have to worry about this.
-
-To disable the restrictions:
-
-- `Windows` > `Preferences` > `Java` > `Compiler` > `Errors/Warnings`
-    - On OS X, `Eclipse` > `Preferences` > `Java` > `Compiler` > `Errors/Warnings`
-    - Alternatively, (`Project`) `Properties` > `Java Compiler` > `Errors/Warnings`
-- Find "Forbidden reference" (using the filter or otherwise)
-- `Forbidden reference (access rules)`: change to "Warning" or "Ignore"
-
-Alternatively you may install [e(fx)clipse](http://www.eclipse.org/efxclipse/index.html), which does this for you.
 
 ### Gradle
 
@@ -60,20 +49,6 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 - Choose where you want project files to be located
 - `Finish`
 
-**Importing Eclipse setup**
-
-- `File` > `Import project`
-- Select project directory
-- `Import project from existing model` > `Eclipse`
-- `Next`
-- Choose where you want project files to be located
-- `Next`
-- Choose 1.8 for project SDK
-- `Finish`
-- `File` > `Project Structure`
-    - Under `Project`, change `Project language level` to 8
-    - Under `Modules` > `Sources`, change `src/test/java` to `Tests`
-
 **Afterwards**
 
 - `Navigate` > `Class` > `UI`
@@ -85,21 +60,11 @@ The [User Guide](https://github.com/HubTurbo/HubTurbo/wiki/Getting-Started) has 
 
 After that, check out the documentation on [architecture](https://github.com/HubTurbo/HubTurbo/wiki/Architecture) and [design](https://github.com/HubTurbo/HubTurbo/wiki/Design-Decisions-and-Guidelines) for an overview of the codebase, and why it's the way it is. Read about the [workflow](https://github.com/HubTurbo/HubTurbo/wiki/Workflow) once you are ready to contribute.
 
-## Other Tools
-
-This is a listing of editor plugins or tools which may be helpful for contributing to HubTurbo. *Their use is optional*; they just might make your life easier.
-
-- [e(fx)clipse](http://www.eclipse.org/efxclipse/index.html): Eclipse tooling for JavaFX. Includes a GUI for viewing and editing FXML.
-
 ## Troubleshooting
 
 **My IDE complains about diamond operator/lambda syntax not being supported!**
 
 This is due to support for the required language level (8) not being present or not being correctly set. Check the project setup dialog in your IDE.
-
-**Eclipse complains about JavaFX classes being restricted!**
-
-See the above section on Eclipse.
 
 **My IDE complains about package names! It expects that the package names be prefixed with `main.java.` or something similar.**
 
