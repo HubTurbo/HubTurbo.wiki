@@ -24,4 +24,6 @@ When testing certain GUI components, if they are children of the JavaFX `Node` c
 
 In order to interact with a text field within a pop-up/dialog window within the CI, the main stage must be hidden first. See `LabelPickerTests` for an example of this. 
 
-## Unit Tests
+## CI Quirks
+
+HubTurbo uses Travis as a CI and even the GUI Tests are run on it. This does expose a few unintended behaviours. If a build fails on the CI with certain errors from the GUI portion such as `NoNodesVisibleException` and so on, try restarting the build. If you do not have the proper permissions to restart the build, you can always try pushing another commit that does not change any functional code (e.g. refactor, write more comments, etc) to get the CI to run the build again. 
