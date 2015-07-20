@@ -20,4 +20,6 @@ Ensure that anything that causes the UI to change is wrapped in a `Platform.runL
 
 To test for events, you can create new events for the test in `util.events.testevents`, ensure that you also create the corresponding event handler. You can then test for event triggering using `UI.events.registerEvent((EventHandler))`. 
 
+When testing certain GUI components, if they are children of the JavaFX `Node` class, they can be interacted directly within the test using their identifier. Make sure that the component's identifier has been set using `setId(<identifier>)` and then you can use `find(#<identifier>)` select it. Any method that uses identifiers can also be used such as `click(#<identifier>)`. 
+
 ## Unit Tests
