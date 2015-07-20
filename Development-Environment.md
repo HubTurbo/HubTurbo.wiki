@@ -33,8 +33,6 @@ Navigate to the main class
 
 ### IntelliJ IDEA
 
-A project for IntelliJ is not provided, but setting one up is fairly straightforward. We can use the existing Gradle or Eclipse setups as a starting point.
-
 **Importing Gradle setup**
 
 - `File` > `Import project`
