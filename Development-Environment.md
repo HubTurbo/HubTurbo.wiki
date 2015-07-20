@@ -1,10 +1,9 @@
 
 ## Requirements
 
-- [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u40 or later
-- [Eclipse Luna](https://www.eclipse.org/luna/) (or alternatives)
-    - [IntelliJ IDEA 14](https://www.jetbrains.com/idea/)
-    - [Eclipse Kepler](http://www.eclipse.org/kepler/) (with [Java 8 support package](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
+- [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u45 or later
+- [Eclipse Mars or later](https://www.eclipse.org/mars/) (or alternatives)
+    - [IntelliJ IDEA 14 or later](https://www.jetbrains.com/idea/)
 - [Google Chrome](http://www.google.com/chrome/) 43 or later
 
 ## Environment Setup
