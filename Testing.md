@@ -12,4 +12,12 @@ E.g. `--test=true --bypasslogin=true --closeonquit=true` (in program arguments) 
 - `testchromedriver` - used to test `BrowserComponent` and `ChromeDriverEx`
 - `closeonquit` - used for test mode to shutdown jvm on quit (not used for ci/tests because that will cause tests to fail)
 
+Most GUI Tests extend `UITest` which in turn extends `GuiTest` which is part of `TestFX`. 
+- Override `launchApp` to define your own program arguments for the test
+- Override `setupMethod` to add any pre-test configuration/setup before the stage is launched
+
+Ensure that anything that causes the UI to change is wrapped in a `Platform.runLater` (if not you will get a `not on FX thread` error). You may need to specify a delay (using `sleep(X)`) to ensure that the wrapped command has been executed before proceeding on to the next line. Alternatively you can consider using `PlatformEx.runAndWait`. 
+
+To test for events, you can create new events for the test in `util.events.testevents`, ensure that you also create the corresponding event handler. You can then test for event triggering using `UI.events.registerEvent((EventHandler))`. 
+
 ## Unit Tests
