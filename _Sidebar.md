@@ -10,6 +10,7 @@
 - Developer Guide
     - [[Development Environment]]
     - [[Workflow]]
+    - [[Testing]]
     - [[Architecture]]
     - [[Design Decisions and Guidelines]]
     - [[Creating a Release]]
