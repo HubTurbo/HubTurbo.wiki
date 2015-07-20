@@ -25,6 +25,12 @@ After cloning the project,
 - Locate the project
 - `Finish`
 
+**Afterwards**
+
+Navigate to the main class
+- `HubTurbo` > `src/main/java` > `ui` > `UI.java`
+- `Right Click` > `Run As` > `1 Java Application`
+
 ### Gradle
 
 HubTurbo may also be built using [Gradle](https://gradle.org/). We use Gradle and [Travis](https://travis-ci.org/) for [Continuous Integration (CI)](http://www.thoughtworks.com/continuous-integration) purposes.
