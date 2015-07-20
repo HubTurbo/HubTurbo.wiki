@@ -10,7 +10,7 @@ E.g. `--test=true --bypasslogin=true --closeonquit=true` (in program arguments) 
 - `bypasslogin` - used to bypass the login dialog (username and password will be left empty)
 - `testjson` - used to enable reading/writing to the repository `json` files during test mode
 - `testchromedriver` - used to test `BrowserComponent` and `ChromeDriverEx`
-- `closeonquit` - used for test mode to shutdown `JVM` on quit (not used for ci/tests because that will cause tests to fail)
+- `closeonquit` - used for test mode to shutdown `JVM` on quit (mostly for manual testing, not used for ci/tests because that will cause tests to fail)
 
 Most GUI Tests extend `UITest` which in turn extends `GuiTest` which is part of `TestFX`. 
 - Override `launchApp` to define your own program arguments for the test
