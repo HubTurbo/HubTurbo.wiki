@@ -2,7 +2,7 @@
 ## Requirements
 
 - [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u45 or later
-- [Eclipse Mars](https://www.eclipse.org/mars/) or later
+- [Eclipse Luna](https://www.eclipse.org/downloads/) or later
     - For Eclipse, please install [Buildship Gradle Integration](http://marketplace.eclipse.org/content/buildship-gradle-integration)
     - (Alternative IDE) [IntelliJ IDEA 14](https://www.jetbrains.com/idea/) or later
 - [Google Chrome](http://www.google.com/chrome/) 43 or later
