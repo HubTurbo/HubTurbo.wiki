@@ -31,16 +31,6 @@ Navigate to the main class
 - `HubTurbo` > `src/main/java` > `ui` > `UI.java`
 - `Right Click` > `Run As` > `1 Java Application`
 
-### Gradle
-
-HubTurbo may also be built using [Gradle](https://gradle.org/). We use Gradle and [Travis](https://travis-ci.org/) for [Continuous Integration (CI)](http://www.thoughtworks.com/continuous-integration) purposes.
-
-Given a fresh clone of the repository:
-
-- `./gradlew build` in the root directory. This will download a local copy of Gradle, then build the `jar` file and run tests.
-    - On Windows Gradle may take up significant memory while running. Close the window when you are done to release it.
-- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`. Simply double-click that file to run.
-
 ### IntelliJ IDEA
 
 A project for IntelliJ is not provided, but setting one up is fairly straightforward. We can use the existing Gradle or Eclipse setups as a starting point.
@@ -58,6 +48,25 @@ A project for IntelliJ is not provided, but setting one up is fairly straightfor
 
 - `Navigate` > `Class` > `UI`
 - `Run` > `Run`
+
+## Gradle
+
+HubTurbo may also be built using [Gradle](https://gradle.org/). We use Gradle and [Travis](https://travis-ci.org/) for [Continuous Integration (CI)](http://www.thoughtworks.com/continuous-integration) purposes.
+
+Given a fresh clone of the repository:
+
+- `./gradlew.bat shadowJar` (for Windows) `./gradlew shadowJar` (for OS X/Linux) in the root directory. This will download a local copy of Gradle, then build the `jar` file.
+    - On Windows Gradle may take up significant memory while running. Close the window when you are done to release it.
+- The jar will then be available in `build/libs/HubTurbo-x.x.x-all.jar`. Simply double-click that file to run.
+
+### Gradle Tasks
+
+- `build` - Assembles and tests the project (includes building the `jar` file)
+- `check` - Runs all checks, including `CheckStyle`
+- `shadowJar` - Builds the full `jar` for running HubTurbo
+- `test` - Runs all tests
+
+If errors occur, trying running `clean` before the task (e.g. `./gradlew clean test`). 
 
 ## What now?
 
