@@ -1,7 +1,7 @@
 
 ## Requirements
 
-- [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u45 or later
+- [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8u40 or later
 - [Eclipse Luna](https://www.eclipse.org/downloads/) or later
     - For Eclipse, please install [Buildship Gradle Integration](http://marketplace.eclipse.org/content/buildship-gradle-integration)
     - (Alternative IDE) [IntelliJ IDEA 14](https://www.jetbrains.com/idea/) or later
