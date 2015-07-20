@@ -12,6 +12,7 @@ Welcome to the HubTurbo wiki! Here you can find all kinds of information about i
 - Developer Guide
     - [[Development Environment]]
     - [[Workflow]]
+    - [[Testing]]
     - [[Architecture]]
     - [[Design Decisions and Guidelines]]
     - [[Creating a Release]]
