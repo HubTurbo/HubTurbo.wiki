@@ -26,4 +26,8 @@ In order to interact with a text field within a pop-up/dialog window within the 
 
 ## CI Quirks
 
-HubTurbo uses Travis as a CI and even the GUI Tests are run on it. This does expose a few unintended behaviours. If a build fails on the CI with certain errors from the GUI portion such as `NoNodesVisibleException` and so on, try restarting the build. If you do not have the proper permissions to restart the build, you can always try pushing another commit that does not change any functional code (e.g. refactor, write more comments, etc) to get the CI to run the build again. 
+HubTurbo uses Travis as a CI and even the GUI Tests are run on it. This does expose a few unintended behaviours. If a build fails on the CI with certain errors from the GUI portion such as `NoNodesVisibleException` and so on, try restarting the build. If you do not have the proper permissions to restart the build, you can always try pushing another commit that does not change any functional code (e.g. refactor, write more comments, etc) to get the CI to run the build again. Alternatively, you can comment on the PR to signal to the dev team that the PR is ready to be reviewed. We will ascertain if the build fails due to the aforementioned quirks, and if yes restart the build on the CI until it is successful.
+
+## Unit Tests
+
+Unit tests are meant to extensively test the functionality of a HubTurbo component. In most cases, this should be done without the use of File I/O. When testing file I/O components, however, do remember to include code to clean up the project directory at the end of the test, such as through `UITest.clearTestFolder`.
